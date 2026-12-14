@@ -1,0 +1,54 @@
+# Wiser Tools License
+
+Version 1.0, 2026-12-10
+
+Copyright 2026 First Strategy LLC (wiser.tools)
+
+"The software" means everything First Strategy LLC publishes with this license, such as the Wiser Tools helper and its tools, including parts added later. "You" means the person or organization using it, and anyone acting for you, such as an employee, a contractor or an AI agent. "A Wiser Tools account" means an account on the Wiser Tools service at wiser.tools.
+
+## You may
+
+Free of charge, for as long as you follow this license:
+
+- Install, run and copy the software to use it with a Wiser Tools account. Any account counts, on any plan, the free one included. That covers personal use, use at work, and work you do for others or are paid for.
+- Change the software for your own use with that account.
+- Share copies you have not changed, including through an app store, a plugin marketplace or a package registry, as long as this license and the copyright notice above go with every copy and no one is charged for the software itself. A marketplace may repackage or sign a copy to deliver it.
+
+## You may not
+
+- Sell, rent or sublicense the software, or charge for it, alone or as part of something else.
+- Offer the software, or any part of it, as a hosted or managed service, or otherwise let people outside your organization use it without their own Wiser Tools account.
+- Use the software without a Wiser Tools account.
+- Share copies you have changed.
+- Remove, disable or get around any account check, license check or usage limit in the software.
+- Remove or alter any copyright or license notice.
+
+## Patents
+
+If First Strategy LLC owns patents that the software would otherwise infringe, you may use them for what this license allows. If you claim in court that the software infringes a patent, your rights under this license end.
+
+## Other people's work
+
+Some parts of the software come from others under their own licenses. Each such part is named, with its license, in a `NOTICE.md` beside it or in a `NOTICES.md` at the top of the repository. This license does not limit your rights under theirs. Packages a tool installs on your machine are yours under their own licenses.
+
+## Your work is yours
+
+This license covers the software. Anything you make with it belongs to you.
+
+## If you break this license
+
+Your rights end. The first time First Strategy LLC tells you of a breach, your rights come back if you fix it within 30 days of being told.
+
+## Later versions
+
+First Strategy LLC may publish later versions of this license, and may offer the software under other terms as well. Each release of the software names the version of this license it ships with. You may use that release under that version or under any later one.
+
+## No warranty
+
+The software is provided as is, with no warranty of any kind. To the maximum extent the law allows, First Strategy LLC is not liable for any claim, damage or loss arising from the software, its use or this license.
+
+## Law
+
+This license is governed by the laws of Colorado, USA. Your use of the Wiser Tools service itself is governed by the service's own terms; this license covers only the software.
+
+Questions: info@wiser.tools.

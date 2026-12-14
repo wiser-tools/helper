@@ -1,0 +1,9 @@
+{
+  "name": "scene-composer",
+  "version": "0.4.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Compose a still scene or a transparent caption layer, make caption lines from narration, write caption tracks and timing, and join tracks",
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "engines": { "node": ">=22" }
+}

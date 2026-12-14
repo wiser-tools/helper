@@ -1,0 +1,15 @@
+{
+  "name": "video-edit",
+  "version": "0.4.0",
+  "description": "Edits existing video with FFmpeg, including audio-correlated silent conform, exact decoded frame evidence, timed silent video composition, trim, resize, speed, text, audio removal, concatenation, sampled frames, GIF, narration mux, loudness and the final joined encode",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "help": "node scripts/edit.js help",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

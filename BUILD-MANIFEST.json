@@ -1,0 +1,3287 @@
+{
+  "part": "helper",
+  "build": "525fa9eaaa179de0000b1ab6d7800171195cba16",
+  "experts": "6d83b6cd4f5bb1a6781a5556c8d5630665f8cc6c",
+  "files": {
+    ".gitignore": {
+      "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "mode": 420
+    },
+    "LICENSE": {
+      "sha256": "ac455a82256dd65c7929f47c4b5b16f598becc7858ac5a0d84c9f4da86e53059",
+      "mode": 420
+    },
+    "README.md": {
+      "sha256": "70cf9276b3931ec6af434860946c4b13df8ae87c97a25d5cb3be29dac46e4f78",
+      "mode": 420
+    },
+    "RUNNING.md": {
+      "sha256": "ab26db5c1acaeb9b57a5a4cb289e5d0f1cc4c278e905f78257adaca0fda7d5d0",
+      "mode": 420
+    },
+    "TOOLS.md": {
+      "sha256": "d4b55d7610bb1e85b701d2fb01916464c4081e6ce631ebc950eff20c32af2a7e",
+      "mode": 420
+    },
+    "package-lock.json": {
+      "sha256": "1861594a9cf183a9f8d57012501383731da88495305123ee9a0dffa2b9bf0440",
+      "mode": 420
+    },
+    "package.json": {
+      "sha256": "20d2879cb54af35899ae637c706a36238323818715db1cbd759a16c0f14f6eb5",
+      "mode": 420
+    },
+    "src/installations.mjs": {
+      "sha256": "5c32692ff3524c4a76c68ba7dd1ce658f99034d3397c4bea4cbd4c3721154b5a",
+      "mode": 420
+    },
+    "src/roots.mjs": {
+      "sha256": "086b510b3f1726b812b9d0e04b70c70f34e0e571b0e5248044634839a9982194",
+      "mode": 420
+    },
+    "src/run-tool.mjs": {
+      "sha256": "b4aed8a209106072ca0d254586f29b5a8f89105a4f19d47f697ce0bf49ceb7cd",
+      "mode": 420
+    },
+    "src/server.mjs": {
+      "sha256": "6512bb72615dc5e1fa03c7e7cd492c7268b89e9b7bbc63add3d350065f7e4ef1",
+      "mode": 420
+    },
+    "src/tools.mjs": {
+      "sha256": "5194abab6c4d7a3b769a4f2ae96af0e80bc21045053cbefeabbc6187714e520a",
+      "mode": 420
+    },
+    "tools/beat-coverage/TOOL.md": {
+      "sha256": "a55bf84b8b6fe5241955b4d3272164e2391937c340abf1758d10ed773e738577",
+      "mode": 420
+    },
+    "tools/beat-coverage/package.json": {
+      "sha256": "c19a84f4c36e8c6ce1a47037f681f2e67466eadd709213cbe68041ff9aefb7c6",
+      "mode": 420
+    },
+    "tools/beat-coverage/scripts/beat-coverage.js": {
+      "sha256": "cbe34e1a809e5bbe3d75c176085b5a2fb6b99a12eda7192bfe742ec8d16c82bd",
+      "mode": 420
+    },
+    "tools/book-publisher/SETUP.md": {
+      "sha256": "53bf8bd55adf6b5c274dce41d01f3ae4f698e5a1535391b6a138251a1d2e9ce9",
+      "mode": 420
+    },
+    "tools/book-publisher/TOOL.md": {
+      "sha256": "bf0e3abc5d052a0e8fa542c3f2c515818bf5be0ebcae7e01f34a57131e3e6260",
+      "mode": 420
+    },
+    "tools/book-publisher/configuration.md": {
+      "sha256": "32b13466e89418a50b702a6979a443a78c05fc77bd3dccd3a4684d11f66b579e",
+      "mode": 420
+    },
+    "tools/book-publisher/filters/boxes-filter.lua": {
+      "sha256": "742ee81e910125e384b66430ab507184e4ebeac89a8cfed847b12dbdca9ad2b2",
+      "mode": 420
+    },
+    "tools/book-publisher/filters/format-filter.lua": {
+      "sha256": "3bfea4a161f0cc9cee955a51c672e95c42cf4af7d300a2b6c5ffd79ed9da6752",
+      "mode": 420
+    },
+    "tools/book-publisher/filters/index-filter.lua": {
+      "sha256": "cb229b90bd0b5161c974ab240313646ef63968046b83ac82f7fd8c7ad6860baa",
+      "mode": 420
+    },
+    "tools/book-publisher/filters/list-width-filter.lua": {
+      "sha256": "1d4cdbbcb78bebf7996f0b71fea5dc5fdd75bc7b52f946bcbe52db9afe758654",
+      "mode": 420
+    },
+    "tools/book-publisher/filters/parts-filter.lua": {
+      "sha256": "6845143c89b7bf6a19fe2ba044500897cc270602c197acd828bd992ce13b8387",
+      "mode": 420
+    },
+    "tools/book-publisher/package-lock.json": {
+      "sha256": "3510246eba584a0331081f25885dc827b378f6f26340db1172c94ac78b894f1e",
+      "mode": 420
+    },
+    "tools/book-publisher/package.json": {
+      "sha256": "0ba02fbb04730a2e0391fe5bd707dd02dd508588f4d124015d9852b584297d52",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/check-pdfx.js": {
+      "sha256": "f4fb0de2d2c2df57b4b9bed88829827a6e8708e7c52d6b3f4a89d5525a9ced6e",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/epub-metadata.js": {
+      "sha256": "3fee0acbdb55ec7f0c3f95d4bf233207d9f13cd707e7158c053ad6f0fed70ad4",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/epub.js": {
+      "sha256": "9a8aab5e9d2fca142223026eeaa0a1902564a680ccba44c6ee93f460ce26bd40",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/epubcheck.js": {
+      "sha256": "36f2412d8f38595e2318596ec8d4aa3ab7a85addb64294a24d6a749b53b00824",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/extract-pages.js": {
+      "sha256": "a0363d332ff8e60c27486a24fbff53b294b0351d51bcce6a24544c66955732cf",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/font-audit.js": {
+      "sha256": "ebdf54704ae0ea2be243e37306220fea7cdb3111f80c8b7c0c22430e5e861ff6",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/index-terms.js": {
+      "sha256": "193978339eaf21ab70bce44466740f0dfaa72a39864b74e858d78dbec8d01378",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/init-book.js": {
+      "sha256": "44cc85f5a11d49aece4250db25e24a7601a40b8d38c7e47ee4a5b46c8119993c",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/publish.js": {
+      "sha256": "c8bf36dfe6ee7300d830c47177c79988d17a8a4fafdf48394090bfe95b6af22b",
+      "mode": 420
+    },
+    "tools/book-publisher/scripts/validate-book.js": {
+      "sha256": "cf053d1eea33eb8e3462d920669b4815f65e51b597f6f7b8bf09c0c21138a228",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/book-AGENTS.md": {
+      "sha256": "06ba6c7787a1310d5cf27dea3946b2518828aa907b22c07bacaa64f9c8f537fb",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/book-config.yaml": {
+      "sha256": "3337b97ad6db951817074b5799cc87e2c37ffd41919b3a02edc7436dd725111b",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/epub-styles.css": {
+      "sha256": "07f33ddd37fd90415f70bd354fee4afcdd4562d2b892ed0224eb7782cf41f9a2",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/first-chapter.md": {
+      "sha256": "90ec0332164446b636c456c9d5eab4eea200bca2ef886ffb51919bafd99bcdf6",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/pdfx/PDFX_def.ps": {
+      "sha256": "bfa371a495e1cdf44027cd2c99d7b78dbfa1a51e1f02f6d831b3b204d64becb1",
+      "mode": 420
+    },
+    "tools/book-publisher/templates/print/book.tex": {
+      "sha256": "37795b0412ce562e33c8e72d280d78d36a922161033fcfd32cdd33e919a48319",
+      "mode": 420
+    },
+    "tools/browser-control/NOTICE.md": {
+      "sha256": "5005739fbcd403444e95df50588cb8daa48be2a399510ccde9e5f0cce9b5c7e8",
+      "mode": 420
+    },
+    "tools/browser-control/SETUP.md": {
+      "sha256": "94ea3cb4337c16643dc7872da84a398490e2feebe5cc389d373ebfc911dac2d5",
+      "mode": 420
+    },
+    "tools/browser-control/TOOL.md": {
+      "sha256": "32b48c2fd75a954419ac341221fe64e5ab343a97ad71658012e299586c42dfd7",
+      "mode": 420
+    },
+    "tools/browser-control/package-lock.json": {
+      "sha256": "7fbfb79158cbc44419961d62f260859202eaf47f62f976ce25c3cbe0aa9184d8",
+      "mode": 420
+    },
+    "tools/browser-control/package.json": {
+      "sha256": "2ec76c972091a564578fd5f1ea3d0c37f44c1b518727ab7d15017bf6c7df54a5",
+      "mode": 420
+    },
+    "tools/browser-control/scripts/browser.js": {
+      "sha256": "701a272fd4e36a872de8c202025c97167a072cb3df127430b8f27ddcbbcf6c1c",
+      "mode": 420
+    },
+    "tools/browser-control/scripts/lib/profile.js": {
+      "sha256": "d3b016e3188c7890285ad377523f5ccd740483cc9e9dda2f9c742943d22b1521",
+      "mode": 420
+    },
+    "tools/browser-control/scripts/server.js": {
+      "sha256": "58c2fb968dd5b477654fd237c8ca031f5d8d17e701bc20398b81dec46cb734b8",
+      "mode": 420
+    },
+    "tools/chatterbox/.gitignore": {
+      "sha256": "b2a8eeb706bae9d00bae90e9ddee05d317da1c90eaf4ad7918e54745e514cc82",
+      "mode": 420
+    },
+    "tools/chatterbox/NOTICE.md": {
+      "sha256": "11d064cc91a76569a997b216cb58c8492e4f5f150f93339d617d324256a50d31",
+      "mode": 420
+    },
+    "tools/chatterbox/TOOL.md": {
+      "sha256": "a0707830910d530b56d3435d97ac47102fce364254f5bef7c7f3a08982dc8e83",
+      "mode": 420
+    },
+    "tools/chatterbox/packages.json": {
+      "sha256": "146cb27340567fdc50804fe1fa60425603d19e437f7f8b10b3f2e5a0ba794d4b",
+      "mode": 420
+    },
+    "tools/chatterbox/perth-files.json": {
+      "sha256": "cddc962b04743d3a3ec43c0b0cf37495f2228b1d934b96718d673ae7a9239f0f",
+      "mode": 420
+    },
+    "tools/chatterbox/requirements.lock": {
+      "sha256": "3d857bb7d93728a2709064cc15be06803d154a3c8fc63a7c1e743adc27869866",
+      "mode": 420
+    },
+    "tools/chatterbox/scripts/chatterbox_tool.py": {
+      "sha256": "0b5b0055e70ea65ffae11c3159e3a98be60c20c2c5be918ce7b544ce57b28fcf",
+      "mode": 420
+    },
+    "tools/chatterbox/trial-words.json": {
+      "sha256": "0244a6f0fcd0c7d96b04f132014e669105c93338432af52709f769f97f38a52f",
+      "mode": 420
+    },
+    "tools/chatterbox/trial.txt": {
+      "sha256": "54b38118d5aa0b2288d13ba8e7f04c63f7681848af0bdf461cc549cc94a37689",
+      "mode": 420
+    },
+    "tools/chatterbox/weights.json": {
+      "sha256": "09f1d11a722737bb160bb34acee25cbc59569d2a41a7df4ffab52661c5ad35e1",
+      "mode": 420
+    },
+    "tools/content-harvester/NOTICE.md": {
+      "sha256": "b2f1e5fa9e9a5e588580eabb996e50130d154f971503f25e1859a510b646ecfc",
+      "mode": 420
+    },
+    "tools/content-harvester/OUTPUT_SCHEMA.md": {
+      "sha256": "bf4e01934a36c61cea71ee04b8acb92db8837aad06584315f0020f4d65b56413",
+      "mode": 420
+    },
+    "tools/content-harvester/REQUEST_SCHEMA.md": {
+      "sha256": "e3dd02bded62978b7277db4cd6187ae256a1065966726cef31c331cbc2d3f945",
+      "mode": 420
+    },
+    "tools/content-harvester/TOOL.md": {
+      "sha256": "153d9f663b157192c16da9918e12fb91f2a0e67ef8b321739eb3dfbff7fa2984",
+      "mode": 420
+    },
+    "tools/content-harvester/build/nodable-entities-3.0.0-LICENSE.txt": {
+      "sha256": "750cb3fb6362804957ef52caaf9b5c824015be44d494637330d7cd8834d31d40",
+      "mode": 420
+    },
+    "tools/content-harvester/dist/harvest.mjs": {
+      "sha256": "d60480b9f609cef689c7356e6134677d5d9695e3f2fd0fc83ac50f08fe2e4708",
+      "mode": 420
+    },
+    "tools/content-harvester/dist/inputs.json": {
+      "sha256": "d9eb2cf2672717c5759417cc2c2864f485e204e3d6b23ab98b3c50fdfa2a671d",
+      "mode": 420
+    },
+    "tools/content-harvester/package-lock.json": {
+      "sha256": "0bedd44465c14bad3cd3dfefa3dc508f593ab46ab572d8d611843e40a9483c33",
+      "mode": 420
+    },
+    "tools/content-harvester/package.json": {
+      "sha256": "9a26615c725c2867cd0b5e905378b59b0a6e2da6c2d1e33eaeb477dcad031aa0",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/adapters/rss.js": {
+      "sha256": "fd429b4643949322f30d61a4a2c4bc6b808b62929b37cea741d7dd714a722804",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/adapters/urls.js": {
+      "sha256": "08238051b86af4f8075e37d8cc308980406b36c3ba833bf2d1b29e1c94c1543d",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/harvest-core.js": {
+      "sha256": "2d918060854f80920e84dd846de4ed9f450a14889c5fdaaa74ad9647354215c1",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/harvest.js": {
+      "sha256": "74ba7287664ee31a511987a526dd19d55ca0618436c65b60c8167e8be81bcc22",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/dedupe.js": {
+      "sha256": "025649ad4526fa2aaa6935bc13bda63e4374267726553bb7b5be19fb763ced4b",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/fetch.js": {
+      "sha256": "e5a47d08859f00b2398311abd7211177b81f96c56bb4eefc8a2d8eb7eea04b0d",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/filter.js": {
+      "sha256": "905ccc46b1b7641cc42ad8e1043ce7c931a25671e5309bed1ebe56dd46bf9167",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/normalize.js": {
+      "sha256": "290e4dfb3db947d555aee2d38680a27175d46d1d8cc892cb41e98bb111e4faf1",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/rank.js": {
+      "sha256": "ad7ec1841414e1ea893186297e6a568c5dbe9d29392238e45d50117f81432fa6",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/render-core.js": {
+      "sha256": "64f97983dc354ab522b7267d0027137207b8f1e90bd342c5e8e4c0f33ac3fdbc",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/request-cli.js": {
+      "sha256": "9c1cc8d0d7fccbcb5f3361322c01aabc5fb3362387f68b0a3fd9b6c747bfa7bf",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/request.js": {
+      "sha256": "4a497f996f2f7ce26e97dfb77c9793740342ca5a0d3712f9a5b56514c343b737",
+      "mode": 420
+    },
+    "tools/content-harvester/scripts/lib/size.js": {
+      "sha256": "81059a58f6aa784e6a90855bf1b9761b52a1432b0f04bb2bd15093027628ebf3",
+      "mode": 420
+    },
+    "tools/copy-check/TOOL.md": {
+      "sha256": "ee8a6101397161e5b9cab40a9c27102e2308892b11ca40db9a1b9b1123d61df0",
+      "mode": 420
+    },
+    "tools/copy-check/package.json": {
+      "sha256": "281ba9cb184e36754a86efe0f90c5daa54f8591978f37891d48c32003c258d65",
+      "mode": 420
+    },
+    "tools/copy-check/scripts/copy-check-core.js": {
+      "sha256": "ef0f5c8105a15e54067db8fbd7e83db96070b7e0f66ab1e71d11604cce516234",
+      "mode": 420
+    },
+    "tools/copy-check/scripts/copy-check.js": {
+      "sha256": "02b8fbfd1b190af302bf35a6c1671d6ae7c2a0fa9ffd215f94f37ffc106f30e2",
+      "mode": 420
+    },
+    "tools/copy-check/scripts/dashes-core.js": {
+      "sha256": "765293981458a9e03df2659997a768dcc2dee81153fa4dfccd62323214e232bd",
+      "mode": 420
+    },
+    "tools/copy-check/scripts/lib/document.js": {
+      "sha256": "599fed919759ecac17c2cf4a588af39638750d923f6f1f2b645e050227eb3525",
+      "mode": 420
+    },
+    "tools/copy-check/scripts/lib/paths.js": {
+      "sha256": "9e31371105c96de01d1657cc6a644beae89fffdc8eb1f308ce3e92cc9a130250",
+      "mode": 420
+    },
+    "tools/court-filing/NOTICE.md": {
+      "sha256": "7f8b22c10fcb9e48ceaaa50d180d76459a451d20d757d2fb688ce64830e8d918",
+      "mode": 420
+    },
+    "tools/court-filing/TOOL.md": {
+      "sha256": "3bcd448f479523fcdf47811e2aaea50fa1e395fd38ef4a47dc30502a291197d7",
+      "mode": 420
+    },
+    "tools/court-filing/assets/example-body.md": {
+      "sha256": "77cfa25bbc891c3f51f30d0e7d2314e0c8a91c65b5b50870385e492a4c01d713",
+      "mode": 420
+    },
+    "tools/court-filing/assets/example-caption.json": {
+      "sha256": "8821909f6aa407ead8fe4c012edb78c9bd332bc9da8b260ec99b1c97365c22d1",
+      "mode": 420
+    },
+    "tools/court-filing/assets/new-york-fictional-memorandum.md": {
+      "sha256": "836edff80b00a5d067ca43799a4a36c1504a32a934736ae072e8e767dd28d214",
+      "mode": 420
+    },
+    "tools/court-filing/assets/new-york-fictional-notice.json": {
+      "sha256": "7a7e4b39021e363a03ccbfb00ce6fc0843d170b5e674d7ee8b2ee7ad0f7c57bc",
+      "mode": 420
+    },
+    "tools/court-filing/assets/new-york-fictional-notice.md": {
+      "sha256": "84a1a77faad1e66f159f101b26938f6694dc696dcbb8bac96cb64813f40b20f7",
+      "mode": 420
+    },
+    "tools/court-filing/package-lock.json": {
+      "sha256": "bf2bcf7fe1e20e7c3149af3deb245f2a26128feb5248f48e728731e879ae9765",
+      "mode": 420
+    },
+    "tools/court-filing/package.json": {
+      "sha256": "ae6349a91bcf19adf821833fc2628e16f106a85e164633c6c31bb37b9d5b1b0c",
+      "mode": 420
+    },
+    "tools/court-filing/profiles/colorado-district.json": {
+      "sha256": "2f04428d6e2f54c84427adab2ee6cd7e35858fac2e94c993afe6acac844b1f36",
+      "mode": 420
+    },
+    "tools/court-filing/profiles/federal-district-sdny.json": {
+      "sha256": "89508fff24a96d547c983a011af0d5b33dd1b32f50d00939942512307913b1ae",
+      "mode": 420
+    },
+    "tools/court-filing/profiles/new-york-supreme-court.json": {
+      "sha256": "c97090cfe0b60585211c570370d160bfccffdd18ccf2917167c0b42c3149daac",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/body-text-core.js": {
+      "sha256": "7e85a6ca6d20cbbc1b0f1d119a9ffb24869df17954709bade6190f58131c3bbd",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/colorado-compose-core.js": {
+      "sha256": "01d6df5acb5478483aff381f6bb6d5af5c6e3bf265001f2a28d46fcfc29e030a",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/colorado-evidence-core.js": {
+      "sha256": "166c9f4d4f2890a8ddf388565003692183d1faddf587068491d7442776e7665f",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/colorado-layout-core.js": {
+      "sha256": "ed546996b95ea1983bd4eaf2edf5d8ffb4cdfdad128c67dd8c481b6cab258164",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/colorado-schema-core.js": {
+      "sha256": "5b4ab5b7e242324012032a49889f4e0c98475dcfbfa1dc1c80b74336faaf2745",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/compare-core.js": {
+      "sha256": "859cb02d56661134ee876f221207c80d0ab579adb6b869d649e19ddfc152af85",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/compose-core.js": {
+      "sha256": "a96c9b3de1d92b25056e60e00aa5fbffc590f4e8819c40cc5288b3b741eeab87",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/composition-core.js": {
+      "sha256": "82d71f0468d69706f08945937a3dec569970ffd6c97178c1c143bd3a8f9922b7",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/court-filing.js": {
+      "sha256": "ce5de74b33af5278215f5a33eb6385457fa7bf23c3f0a7f07f579c0383c704eb",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/federal-compose-core.js": {
+      "sha256": "b84f8d8df143be3cf26c3d1ae34688306b82289b3eb473385e3f72e1dc87be89",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/federal-evidence-core.js": {
+      "sha256": "be91d2856edec860289231fe9d608cf8b395c9a176c7a405b8c839484ac0a2aa",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/federal-layout-core.js": {
+      "sha256": "f41736c0014fef5e2561da04f6d87c886830e60b62dd98123b2c19a8609c5176",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/federal-schema-core.js": {
+      "sha256": "55c64a2227969e05e596b7b0d92b0d8d87b67862d75e898dfc1e2c251e4cde30",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/filing-text-core.js": {
+      "sha256": "539247d4a6b32221cfcae5503118b7c8662a3d84ebb3c44512371e2dbfead267",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/layout-index-core.js": {
+      "sha256": "583b90b35fddde1f8051fc710f9b1ac9aa61b4f46daeb377989dc0876524d289",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/new-york-compose-core.js": {
+      "sha256": "7c99b283c7e50a230be129aa3ce640f8e45108cd282dd416e3b124ec6f092195",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/new-york-evidence-core.js": {
+      "sha256": "97ab65f7f8dce02a29718956b89c5ebaa0ccda14db5d319daf13365433e856a9",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/new-york-layout-core.js": {
+      "sha256": "a22926d2b9abe8032e6f733b4ada00006e869858b2ff45059ad8eb7ce2e7ae63",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/new-york-schema-core.js": {
+      "sha256": "13d0fb5151154ee99bfbaa59776a2afe6913edb98e7e2e02982bdb3f4118519f",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/pdf-evidence-core.js": {
+      "sha256": "4fc98e595dfae43ed055d1127077cc33daf60c4b1cacbab7b2ae26d0273bc78c",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/schema-core.js": {
+      "sha256": "5f439c2608925e54d0d3966b4a86f4aba7a1de741524c93d3061ccf661ae6a29",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/schema-fields-core.js": {
+      "sha256": "ab8082313d1bbf31f712ac95f9f899e7a7eb2af18b558a30aed5d4e5294c7e06",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/text-evidence-core.js": {
+      "sha256": "0e89386129c77cb88bbf372f03f0c7c44eb932b56d38127f78be2a4ed1b87bbb",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/title-core.js": {
+      "sha256": "feea6576d87d169b64bd35fd9f089af5ba96f6ad7a28adee8ec343443fc3ec4a",
+      "mode": 420
+    },
+    "tools/court-filing/scripts/validate-core.js": {
+      "sha256": "9d64780dbfd952f8989e2cef5847e84e13ded00365e130c2441f4077fd6990e0",
+      "mode": 420
+    },
+    "tools/data/NOTICE.md": {
+      "sha256": "7abc07d94495ce4a4a967d7a60dc27bc98b05ea2fc3fc1a73c410c0ff9d47f55",
+      "mode": 420
+    },
+    "tools/data/TOOL.md": {
+      "sha256": "5b685fc47f266390f56176e84f54507e2b4920303adbc4db9a83227f974aa3c8",
+      "mode": 420
+    },
+    "tools/data/dist/data.mjs": {
+      "sha256": "3300a5a2b32d64823d2cd1bc3e6e64d67b3a3f9a5f8c5458195e5a61ecb11b0e",
+      "mode": 420
+    },
+    "tools/data/dist/inputs.json": {
+      "sha256": "bd90704591a7e9d67b82a67c0f34de8cbb47ee306cf460b3499f3e88d9bb87bb",
+      "mode": 420
+    },
+    "tools/data/package-lock.json": {
+      "sha256": "4c596a0b7a0d2380748efdfb3b67698ff09c8cc231f25d152942977a825b22ef",
+      "mode": 420
+    },
+    "tools/data/package.json": {
+      "sha256": "60b3ae05000e07d34dcf512c37b80887aebfbbafba1ef9142bdd75abd5097fa9",
+      "mode": 420
+    },
+    "tools/data/scripts/aggregate-core.js": {
+      "sha256": "7443b3d2b6eb91d648a92fe403836de01ac3bc6c56e69945cf734d53bea5132d",
+      "mode": 420
+    },
+    "tools/data/scripts/chart-core.js": {
+      "sha256": "e67ba977179d557a9abb719fa8be3ee93b6dae2a5ac70ac8c49186e751f96c2b",
+      "mode": 420
+    },
+    "tools/data/scripts/compute-core.js": {
+      "sha256": "dddd60792865dd1fbbda1d7dd9a174b6dadbe62c50e9ef1a25644bdc4bc385fd",
+      "mode": 420
+    },
+    "tools/data/scripts/data-core.js": {
+      "sha256": "7acb45096841b710880996d91f8c957193893fc0cd043cfc7dfc985eb719856b",
+      "mode": 420
+    },
+    "tools/data/scripts/data.js": {
+      "sha256": "0423cc84a0f10e8407a7dce3b3224229553b5d96287b28c596170895784a6248",
+      "mode": 493
+    },
+    "tools/data/scripts/describe-core.js": {
+      "sha256": "58536f3a4be0b2261781cc97379254d2d058d27718c34900ead31df7700d2eb0",
+      "mode": 420
+    },
+    "tools/data/scripts/join-core.js": {
+      "sha256": "c684b95e067d47d198e7e7f58200a8b6af42d8ec3095816297e950d313855105",
+      "mode": 420
+    },
+    "tools/data/scripts/parse-core.js": {
+      "sha256": "c0f878005e93ffd8a57d08b9ad7db6d86b3c197d0f00eb251f87f7a22b5ff5dd",
+      "mode": 420
+    },
+    "tools/data/scripts/read-core.js": {
+      "sha256": "3765d129e8ea343187726ce97cd2d63da3cbe58b5417c3daaa8f6d0f4eef84c1",
+      "mode": 420
+    },
+    "tools/deck-export/DEVELOPING.md": {
+      "sha256": "9814abed47d7c6b4c813af75a5cf703c51f63643ac2786fec9fcda80bfe28ec6",
+      "mode": 420
+    },
+    "tools/deck-export/NOTICE.md": {
+      "sha256": "27c8b04bbafee99a68c898ee79986ad128c426b2d7979b7274cea737a0398016",
+      "mode": 420
+    },
+    "tools/deck-export/SETUP.md": {
+      "sha256": "5d806c0d6b2f03f5d45118f4afcfec36a5b8b067afeb6ee9ecb5da233cfdbe6f",
+      "mode": 420
+    },
+    "tools/deck-export/TOOL.md": {
+      "sha256": "af8bdf30e006d643a8409b65f936db2d9169b2a3c61fc10a4180b4f64512e8a0",
+      "mode": 420
+    },
+    "tools/deck-export/build/THIRD-PARTY-NOTICES.txt": {
+      "sha256": "2bd4b62ba555b5724a312b5e9d23c3a5a4822d18d31f6bb27b513dcbc0938a9e",
+      "mode": 420
+    },
+    "tools/deck-export/build/highlightjs-11.9.0-LICENSE.txt": {
+      "sha256": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490",
+      "mode": 420
+    },
+    "tools/deck-export/build/league-gothic-OFL.md": {
+      "sha256": "6fa7527b6f9894e0dd8d5ae0050b51d37de15bcf7e6269d8dd690eb9df59aa40",
+      "mode": 420
+    },
+    "tools/deck-export/package-lock.json": {
+      "sha256": "7c0c675fe3210a6628793f9b654950e1605876c8e580bf0b088eb43fc68a128f",
+      "mode": 420
+    },
+    "tools/deck-export/package.json": {
+      "sha256": "bdd523db0a58e8302c5a43fc662655d7bfcec3bb0ddb42bc1fba96c64fe34992",
+      "mode": 420
+    },
+    "tools/deck-export/scripts/browser-core.js": {
+      "sha256": "830809e5e6e5d97262a5349aa1a61fd14cb2fc8e3ad66d1ab5cbe1825e514746",
+      "mode": 420
+    },
+    "tools/deck-export/scripts/deck.js": {
+      "sha256": "76f3252089b58dac5f21e4196bed826575fe344b74eb7b63ab85c272542dc5f0",
+      "mode": 420
+    },
+    "tools/deck-export/scripts/export-core.js": {
+      "sha256": "2dc0d0ad2ba79029a1345e4470f6c9ae278445297f1f4e85a6de3e77f931bc73",
+      "mode": 420
+    },
+    "tools/deck-export/scripts/package-assets.js": {
+      "sha256": "6a8b2911beb3638f6d3504aff2bb81930cc484a62dc8273c49ac7fdc3f378a98",
+      "mode": 420
+    },
+    "tools/deck-export/templates/starter.html": {
+      "sha256": "238a3d0f73c4a0316b0e026c41b5e1d1508fc0d7842c39b1b64375d6fbfa0aaf",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/manifest.json": {
+      "sha256": "de654f292577205927e1bf1b7e13fec5c0cbbc86adfaae2dd96ed35c8fdaf2e0",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/LICENSE": {
+      "sha256": "34014800f4126ac2525e224166f099f26628612e95c41f76d70841b63138c989",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/THIRD-PARTY-NOTICES.txt": {
+      "sha256": "2bd4b62ba555b5724a312b5e9d23c3a5a4822d18d31f6bb27b513dcbc0938a9e",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/reset.css": {
+      "sha256": "1aa8e84c9cabcbfe4d95b19879fe48b9c2c5e6d54574cbe679bc22edb9fe12b6",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/reveal.css": {
+      "sha256": "68f915a11ebf7203c0446576b7e952ff61c5dd02134a8a226ffaf62ed42136d2",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/reveal.js": {
+      "sha256": "46538b52db48724192f59bf46f5e851a18e302777c46f4a34c32709d010d6a29",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/beige.css": {
+      "sha256": "98d3d5021cc5a35cf6b63919337ef3061f71f8c09d6d8b9ee34389b10a898f61",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/black-contrast.css": {
+      "sha256": "39bab5701746b107249b26cd83c80db5ce3b5586bf36dfd8a7d1d14842d870a1",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/black.css": {
+      "sha256": "1f1344b2fb5d70cbc27dce84385ec279685575743e86ebdedf6451e1a2e47571",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/blood.css": {
+      "sha256": "94d8b97e72b16a7c5a8e353f0474ddf09eb05071302175990efda3ee3cc53bfb",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/dracula.css": {
+      "sha256": "6ad62934e8fb01894838788d90b73154586677746c1ae0d7a272d2a7f53510b7",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/LICENSE": {
+      "sha256": "f8a741f43a00e8dc1ba89debfe7cc6c760de0315e9ee47406c17474f9246c692",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/OFL.md": {
+      "sha256": "6fa7527b6f9894e0dd8d5ae0050b51d37de15bcf7e6269d8dd690eb9df59aa40",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/league-gothic.css": {
+      "sha256": "82d18a3cfbde189aefc749cc31d314681e7a41f064141d33ec6687f6fc57223d",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/league-gothic.eot": {
+      "sha256": "8802c66a5594beb2420c8fdb9b0ba87088ff102ca71c819b37e53d4670c93ec8",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/league-gothic.ttf": {
+      "sha256": "38fcc72133411c61e3194afe3a11e64ae268c00d403a87cf3c66a5c07e2d9413",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/league-gothic/league-gothic.woff": {
+      "sha256": "5eef6df86135497f2d0a586c8aa3dc3ace8963234762c16081924714658da2db",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/LICENSE": {
+      "sha256": "bb5f5f9b59ff3ab358efed2c5436e8aa2e12444959c4bde82167b874d5db1b1c",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-italic.eot": {
+      "sha256": "ad4b0799608b5dc860cc3bd7ff4781f2d9e13144e48a2e3d9321ce57c5a12f2a",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-italic.ttf": {
+      "sha256": "d13268affb2204223a1b6b8483afd989a0e2b20bff853eae05fe5d0d32de8ed9",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-italic.woff": {
+      "sha256": "05d3615fdbe7d35c62d6a1308dc48e3985016b69e65926ed37b99fe7e6b297dc",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-regular.eot": {
+      "sha256": "dce8869d25c3abcecb33a3486a3c70bb76aed17c21a74069ee83949b1d209c9b",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-regular.ttf": {
+      "sha256": "c1865d89d798bc2119872b17774361c7406974b9568121a617007e02af344981",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-regular.woff": {
+      "sha256": "d4eaa48ba450f4dd2d024ab5b0e895c73c81475718e5453fd1890254c16b7a57",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibold.eot": {
+      "sha256": "ebb8918da92bae172dfe322a3947929b3df2330dccc6f13c7d8e8ed3815e1696",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibold.ttf": {
+      "sha256": "a53e27232eff5f0bc1ba1c0af7e0759f0aaaf5c0636370b4c54f83c4652ba924",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibold.woff": {
+      "sha256": "b0abd2736335424f9fd3eb27974a36d03783b3db141e0801dca7d3a635218b46",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibolditalic.eot": {
+      "sha256": "dfe0b47abfa0fdb0504d7be14015fa3f1cf9647b97ffd8b3bfcceb25c60f4fa6",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibolditalic.ttf": {
+      "sha256": "e8ec22b619599ef4088c788ec410ea3e70481acc9ec43cc0a7fcd00da6441646",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro-semibolditalic.woff": {
+      "sha256": "7225cacc06c2f360367c138daa4ce727c2a0d26e42875b1f9e802f181fdb81c5",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/fonts/source-sans-pro/source-sans-pro.css": {
+      "sha256": "5292b4fb38f4e609bf20cd98b3e5c039dbd7271d1c9174302305fbaaf42035cc",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/league.css": {
+      "sha256": "7fc64067f17c755c42d681c0980cfd908e679ca32ed1f2453dee11ff633c6ef3",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/moon.css": {
+      "sha256": "d3696656844b424d148936addd9e20f4d956fb967de8f23915bcb35d9df31730",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/night.css": {
+      "sha256": "fb73e4300d4217f80a8a17f1c4414a50fe654a409c8517486a19b73add3443b0",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/serif.css": {
+      "sha256": "39fd52f089ab189264a264db1a7d8d5a501ff6fe0ef23313e28bbb00a3e4e14f",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/simple.css": {
+      "sha256": "f04a7ec3204c65544f9a7bfba7690d56744f26084901b0c8e112c4b49d67b737",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/sky.css": {
+      "sha256": "b6b2f91ec0c9b12dab2b2a589d8d1984097015a50ef36a3e3807a449d54b6467",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/solarized.css": {
+      "sha256": "79fbcc47d85faffb3b68c00b048f137adc9693de8a4e078baa335d0872d6a1bd",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/white-contrast.css": {
+      "sha256": "54b5221ac686cb8ce3f243e390f5f69fd2bcd962d165a2166ad959d2aca502d0",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/white.css": {
+      "sha256": "97f64970ffd6c745ffab96ad26c504950f665e18fa851ac8864fc1851ce99780",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/dist/theme/white_contrast_compact_verbatim_headers.css": {
+      "sha256": "3a5b4a2c0c8916c10d6833d0ad87bb3d63fa3edb7abaaa2432bef6003ef26be4",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/plugin/highlight/LICENSE": {
+      "sha256": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/plugin/highlight/highlight.js": {
+      "sha256": "38cb5c336e11fdc4a798b074555f7a2305f5f65c217ac29876e79526e58f818b",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/plugin/highlight/monokai.css": {
+      "sha256": "504e51314144f3f8327155dc69502ba10b1a4991ae4cc3fa70086cf155465999",
+      "mode": 420
+    },
+    "tools/deck-export/vendor/reveal.js/plugin/notes/notes.js": {
+      "sha256": "df1201d19d03241a2897d39c3d38768177df1cbd4bde06327b321cb83461ae89",
+      "mode": 420
+    },
+    "tools/form/TOOL.md": {
+      "sha256": "eef0d922fc39231d3da5ba19d2c11dea662ab8f66331d8ed7a2c070536810d6d",
+      "mode": 420
+    },
+    "tools/form/engine/boards-lib.js": {
+      "sha256": "10eb31754aa39c8cea4b06894b399bee0cb993edbb47021050a90b9a946f6d4c",
+      "mode": 420
+    },
+    "tools/form/engine/boards.js": {
+      "sha256": "2c9edfae4208992ce151d80266b9cb362b395fe2d41c28d235cee914b45386df",
+      "mode": 420
+    },
+    "tools/form/engine/chat.js": {
+      "sha256": "d75f41b1378e968cea92c3418917aa94ae036b5bfc2b8c7cfa06a081861ce10c",
+      "mode": 420
+    },
+    "tools/form/engine/engine.js": {
+      "sha256": "f27b49c46718acdee480eca1328bbdc3d76a10f0395ed89b1eeece70cc4d8f01",
+      "mode": 420
+    },
+    "tools/form/engine/local.js": {
+      "sha256": "82575738a182df8a18eeb74c570add290f9c622f052903f7ef28b2207d381523",
+      "mode": 420
+    },
+    "tools/form/engine/style.css": {
+      "sha256": "3ea3416a099fe0880de18fbfc86de637bc8ee4521f46caeab002ec0d0e093202",
+      "mode": 420
+    },
+    "tools/form/format.md": {
+      "sha256": "f1026d9a34c226990cc004e2150ebdc6041b3987eb0f856ea0022f250b476450",
+      "mode": 420
+    },
+    "tools/form/package-lock.json": {
+      "sha256": "8f13af50326cfedb5be16f7591ff219a5319fd212dd6871b851cc7ff92e5e117",
+      "mode": 420
+    },
+    "tools/form/package.json": {
+      "sha256": "f0a52e1d888695dfa8564988a97eecf26e4e7cb0d7a6829daa7fd165c2482c80",
+      "mode": 420
+    },
+    "tools/form/scripts/ask.js": {
+      "sha256": "b37703749b4fe7be2aa97e5b5015d78d0067fe8efc756bf28215bfc6df80a5f1",
+      "mode": 420
+    },
+    "tools/form/scripts/boards.js": {
+      "sha256": "501514632e543a791b2868f62ecbf35dfdbcd006213c8910128a6afefb296f78",
+      "mode": 420
+    },
+    "tools/form/scripts/form.js": {
+      "sha256": "9877976fac10c385954c0c29e7699f93814570b01e6c36e44990f375bdc92a0d",
+      "mode": 420
+    },
+    "tools/form/scripts/format.js": {
+      "sha256": "f1f0eb3e4e152d72307956d17e85510cd451fff4dd515b279ef5fa59d5fcf69e",
+      "mode": 420
+    },
+    "tools/form/scripts/listener.js": {
+      "sha256": "5dcadfbbe7dcfb10601558c7cdb4810fe99626ddd39f339e57bbcafc9b5fea87",
+      "mode": 420
+    },
+    "tools/form/scripts/local.js": {
+      "sha256": "ed70498b3983c0dcbc86139c402af5bc10e60423ce7039f643c6b1504b3ce9b1",
+      "mode": 420
+    },
+    "tools/form/scripts/page.js": {
+      "sha256": "0ba6ec9c9176c0ec4d16a59710eb6e39a884977b7d9cdcebbdcd8117cc85a712",
+      "mode": 420
+    },
+    "tools/icon-set/NOTICE.md": {
+      "sha256": "11d361ac929d02fe43ef46bd39438489e46f033de2cc22f17fb5af506c607cfc",
+      "mode": 420
+    },
+    "tools/icon-set/TOOL.md": {
+      "sha256": "77cf563d241f36168007603d8b12392e57b31c782667ed9488faf24452f1b2f1",
+      "mode": 420
+    },
+    "tools/icon-set/package-lock.json": {
+      "sha256": "ebaa990c116dc9a269db82f5433c43bb3d3a3fb37d33ce13ca6c281dac12c19e",
+      "mode": 420
+    },
+    "tools/icon-set/package.json": {
+      "sha256": "532e08125efec2b2a05c874dd7fd92354d11c46f11805542d7f69b48c9aa4659",
+      "mode": 420
+    },
+    "tools/icon-set/scripts/icon-set.js": {
+      "sha256": "80c7f17d19c7b51b8990d6b8c826f4e7c2dff25fe36b51247119d6354ec58945",
+      "mode": 420
+    },
+    "tools/icon-set/scripts/lib/icons.js": {
+      "sha256": "30b3c8fb238f68d239b91a5ff9ab999bc234fa92d69764782b81d29f4c2d6742",
+      "mode": 420
+    },
+    "tools/icon-set/scripts/lib/options.js": {
+      "sha256": "a68519331f6a4a2eaf804a462db1de9dea1072207f160a99d9cdb08710b3592a",
+      "mode": 420
+    },
+    "tools/icon-set/scripts/lib/search-core.js": {
+      "sha256": "2ec1d4802a4b80a65461bf131053f7b311f2f47e9e641c3655b85323e112c02e",
+      "mode": 420
+    },
+    "tools/image/NOTICE.md": {
+      "sha256": "728583f731e56abdd31902c59ee93b10dff30b38d0c99034be3dcd3ef2b6ca2b",
+      "mode": 420
+    },
+    "tools/image/TOOL.md": {
+      "sha256": "c4d057374e60de5bd0f24c13d85f197c118150018f884086afc7a1e443d5c9d2",
+      "mode": 420
+    },
+    "tools/image/package-lock.json": {
+      "sha256": "2a5dce5ed97c11cae5ad921a032bfb52fb26ad5b444aff2ad40f5ce759e7d03d",
+      "mode": 420
+    },
+    "tools/image/package.json": {
+      "sha256": "7dee69150a0260abf379bc2794a8cebc852028b861af7158b4734804e8a76903",
+      "mode": 420
+    },
+    "tools/image/scripts/edit-core.js": {
+      "sha256": "976697f48664aa49fb5c209264623f8a8b9a2a904799652321547fc41538e21a",
+      "mode": 420
+    },
+    "tools/image/scripts/image.js": {
+      "sha256": "af19fd6b4e053ee1bb86e8b22ca70ea67a0b2e45f00d0521c30ebe86881685b8",
+      "mode": 420
+    },
+    "tools/jurisdictions/TOOL.md": {
+      "sha256": "a679208fbdf8381ba1194f7342cffc7ad1ceed578a6b4e6d5c3fde74f6c3a916",
+      "mode": 420
+    },
+    "tools/jurisdictions/package.json": {
+      "sha256": "2377764f72538b5d8b5ca329d59363f70352b377d0e7de433b53eddc61ef8d98",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-class-action-relief.txt": {
+      "sha256": "c72e0db12a9e6b420fe09deda3e098100d0a5793cafc33ad3591118819e3e6e8",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-deceptive-practices-limitations.txt": {
+      "sha256": "53258104fb956f88ef652943cb48b276ed591eef122b2ef1906e0f18460f85da",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-deceptive-trade-practices.txt": {
+      "sha256": "b0d0fe931ac2603569075fc6003ad28e4428a67b6875a27fbf5cb6a7bdeaa8f5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-private-action-damages-and-fees.txt": {
+      "sha256": "a77e1740358635f822911f02b125f953a3633b326c0e1c18582aaf664f2863fe",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-private-action-elements.txt": {
+      "sha256": "e6ead77daaa0d24c15434f3db327529bac9cc430912172ae07b94683ff58c0a0",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/consumer-private-action-eligibility.txt": {
+      "sha256": "1859b8e22913ea86e4b3be1cbd53b164d227ae0050208951f2b4abaf948b8ad3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-accrual.txt": {
+      "sha256": "22163c81913204a7763ffe304cfd6f6d133323e1cd0a38128eb67f09f12b2e4d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-agent-ambiguity.txt": {
+      "sha256": "b235f6329a2abdcbe36fa7eed24160652d96fd522c85b531864fbdf906af4f87",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-agreement-and-nonperformance.txt": {
+      "sha256": "e00f62c8be2dcba515c9939731d0aa3742b437bd561d2f1fd4ac7532c7f781c6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-ambiguous-written-authorization.txt": {
+      "sha256": "fa46bfc00638941dcb23453241888ee5b77b0c57a87e72bd9c34da643c95a98c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-american-rule-fees.txt": {
+      "sha256": "4dcc3e63d7caf4dc530613b081fa81b5b84bffefe0284dcaab13b93288d11bb5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-breach-and-substantial-performance.txt": {
+      "sha256": "87e2b7cfa731d4041a4915a9e8b9072f150a8ff55f2f7b69575fa97122959633",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-essentials.txt": {
+      "sha256": "b49122f1b4b0ff5aa5a3463e85477c46dbf50de46c4f59be5c6b2fcbb3c859dc",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-estoppel-and-statute-of-frauds.txt": {
+      "sha256": "71f9186c27cdfaeda77cbafc5dc734a688bf80f01484c943e1c31de0a5b8a1c4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-expectation-damages.txt": {
+      "sha256": "a1dfb85f06f439c273a38026a32e144608398165b53a65ac30aa0b7463f84b48",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-general-and-special-damages.txt": {
+      "sha256": "bc34f46ee044488f998b8664e2d6972a02291412d7cb9d9d02a12735bf23a402",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-buyer-restitution.txt": {
+      "sha256": "a8234ac8aab5d594cb0327a361a047187171eee47d4bcf0cef787ed54d9f7ac6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-consequential-damages.txt": {
+      "sha256": "35a1aa371c9b4a825b33e7705c61e462a2da7fea35ff786867a7b4680347cb8a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-extrinsic-evidence.txt": {
+      "sha256": "a77da131dfd64bfc11d9ba86d9e686042bbca56898435d12b588b49c6ae176ac",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-liquidated-damages.txt": {
+      "sha256": "a0013e7e4cc1c72a60dc0e859ca90e822ff17f7bf841bb2d9632c8791a62f96a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-offer-and-acceptance.txt": {
+      "sha256": "32960190d1670920a3c50c82fb4b7fb35e8367f930de2eaff51ad29178b2d5d0",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-specific-performance.txt": {
+      "sha256": "d3219665be34e27fae6ca0f45ba419d9090af483db9a6581d9ae74a2e6b7af99",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-goods-writing.txt": {
+      "sha256": "efba8ad9e94abda51633f830b110feb464688ef91ee3b7bc167f6cc39c071a5c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-impossibility-assumed-risk.txt": {
+      "sha256": "65e2bfc0a89fe33ed120f45df8db6ed28e1ebb35612171b32bcc6cacb96aac9f",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-impracticability.txt": {
+      "sha256": "d00d552705808e51f95bf4e134a7a94122cf3df54a5ed29de5b90542708b3d46",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-insurer-noneconomic-damages.txt": {
+      "sha256": "7afb35f44ea3803eeb49b2bdc7fe82e72b582d1e816043025fa31e4b994c5359",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-intent-to-make-offer.txt": {
+      "sha256": "e318f4d8e4f485f14c63c469a588bd802f3cee9b4475d2eebee813e3f9950a66",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-limitations-debt-and-instruments.txt": {
+      "sha256": "cdaeb14e83ff22cbb9d84a6c7923c8b013bfbe83227666638417cdc25bba7634",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-limitations-three-years.txt": {
+      "sha256": "1d55f29959503d3b7d00a50321aace6edac9ddc4293dcbc2861b45c2aa9cb6e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-liquidated-damages-election.txt": {
+      "sha256": "6ff93762cd5176e1e365bc23ada1bfb68675acaafdee631d632b50eeb236eb0a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-liquidated-damages-test.txt": {
+      "sha256": "da7b991ed1da75401989f669bb92fa57f9bbc0a3ec13af69e7ff0faef65f1f10",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-non-goods-writing.txt": {
+      "sha256": "8af53b8771980702cbfe963f785a2c31f1a09a151768f447856460d061f43cfd",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-noneconomic-damages-statutory-limits.txt": {
+      "sha256": "04a024d18258d7cb4035520c9479ee9d653f8baadcac38575158638a973d9fb5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-promissory-estoppel.txt": {
+      "sha256": "48ccea36e626cbb2f650ba8d02af8e150ae005bb63f9e69641533aba8b921e06",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-real-estate-sale-formation.txt": {
+      "sha256": "bd9c1a9a5704496fe5c010fc9f680af54fc06c0781de4edb5eae5ceb702b8840",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-real-estate-specific-performance.txt": {
+      "sha256": "9eaf623bc121302de72de6c10f9aca5e6436added2a184785c14e8f4389f168f",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-specific-performance-equity.txt": {
+      "sha256": "d5acdaea049700724adbbf54cef419a0ede4273d8109f3ed3550f6f6ecf55186",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-statutory-attorney-fees.txt": {
+      "sha256": "2a1dbc1aedeb3df7201380352970707128cfea64249ec3b18cb2633222a8ffe5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-ucc-consequential-damages-limit.txt": {
+      "sha256": "219f1f99f916b4ae4e9cde53d807f7ebbac6b3aea638412cfa76888c25325709",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-ucc-discharge-after-breach.txt": {
+      "sha256": "863bf5607544d8f6325856cd2b5c261f4675ae5d2042b38200377d4d7d158869",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-ucc-expectation-remedies.txt": {
+      "sha256": "219f1f99f916b4ae4e9cde53d807f7ebbac6b3aea638412cfa76888c25325709",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-ucc-good-faith.txt": {
+      "sha256": "8d3b606ec2716d143e71c82e91694d19ae3e7d48a661d86e680ffcdff9a27548",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/contract-unjust-enrichment.txt": {
+      "sha256": "178a7046cfdc9083aed7e640ffd32fc8fce1c5521aea0ccb3f248f28be5ac33a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/county-civil-appeal.txt": {
+      "sha256": "2d09b8fc7c2f82dbfa8171dcc08c238bf74af28622833c03e2b741c50dd12e0a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/county-concurrent-civil-jurisdiction.txt": {
+      "sha256": "5c54e502335665337daf6b5ab86a6b086e8ee1f7e77dea837f61d3dd16cbee23",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/county-docket-fees-2024.txt": {
+      "sha256": "c5fad0891ae40bb231cecb2cfd8eac84a84d876c85b3cb31963d722fa2b7595c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/county-lien-and-possession-jurisdiction.txt": {
+      "sha256": "c980fc68fae3ec65d7a26a8c6494db3c4d8eb23507814831cba4b382a0c372ec",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-concurrent-civil-jurisdiction.txt": {
+      "sha256": "5c54e502335665337daf6b5ab86a6b086e8ee1f7e77dea837f61d3dd16cbee23",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-declarations-of-rights.txt": {
+      "sha256": "ff859359f20f42a04d9095ffd04e22715ce1170cd87acc1d48d550ad8b856317",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-discovery-response-working-period.txt": {
+      "sha256": "22f04b39622e9fc12c14fea70894696f7897ed49ce4eb1b546ce40c46d9e8911",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-discovery-timing-and-sequence.txt": {
+      "sha256": "e712fd312093d2c80e70ebafb608cce94efd1de7e490cae2f12a408b98df4561",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-docket-fee-2024.txt": {
+      "sha256": "63a45efe1c226ade37a58b3727dd177228d3a6b23be20e38623bc476f1a44571",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-general-civil-monetary-jurisdiction.txt": {
+      "sha256": "5c54e502335665337daf6b5ab86a6b086e8ee1f7e77dea837f61d3dd16cbee23",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-motion-conferral-and-certification.txt": {
+      "sha256": "27c3a005ac1280cdfd68ca161b706951ce5eb30f9654344da9efb557a6c1e43e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-motion-reply-period.txt": {
+      "sha256": "be2a21e1535a570144d4345e2edfd74d83e6786518b779d125f32d4dd269aa16",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-motion-response-period.txt": {
+      "sha256": "faa8f7a00566036d52e32cff57b9c3dea569457ad65b7b2d37fe325659eba5f4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-packet-cost-waiver.txt": {
+      "sha256": "72c2fca5819c11431235a49e1f410fc700905e6e99fe25e3d1acfd8f2f08f779",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/district-party-and-court-caption.txt": {
+      "sha256": "662ddfe363a782e17b64cdca3f1c32b7b5d998727c7104a1fde49f2eb243a5d2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-after-acquired-resume-fraud.txt": {
+      "sha256": "26c7ee45f012837b15c21ea01ed5bb70b2948430afa641ac08400d146d5924ef",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-at-will-default.txt": {
+      "sha256": "15e5937b328ad678bc8745bcca6558faa1f167d4cde5fe3ac5272c87ad72be1e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-bonuses-earned-under-agreement.txt": {
+      "sha256": "4f192abe36b13034d76728cd4184c574e7f8f8298693070805da342b97b16d9b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-constructive-discharge-resignation-request.txt": {
+      "sha256": "7750e507ca62bee35b851e1656c4fb36d671ca32e33eb3c4a9d5417049ba8964",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-constructive-discharge.txt": {
+      "sha256": "5025c22c03dc0507e204c090987a7c424fb028afb644af0ce355e622c8723a5d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-contract-breach.txt": {
+      "sha256": "ee895aa21851c97527998c3aabc792e566ed68f0c1dda02ed999b90c0e9af48a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-contract-limitations-determinable-amount.txt": {
+      "sha256": "cdaeb14e83ff22cbb9d84a6c7923c8b013bfbe83227666638417cdc25bba7634",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-contract-limitations-three-years.txt": {
+      "sha256": "1d55f29959503d3b7d00a50321aace6edac9ddc4293dcbc2861b45c2aa9cb6e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-discharge-damages-mitigation.txt": {
+      "sha256": "0c1aa2c8a8d15d3acb2be0e18e740c090c3b515cd8f5b2ad363533255d92cc9e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-federal-age-waiver.txt": {
+      "sha256": "24efd500637b319ac1f595672b4340fb2ec6cc769506212bee3117c09998a947",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-federal-arbitration-written-agreements.txt": {
+      "sha256": "9e4f9174c581330d33263c5c0aa23b21a125f290a249beb573e13149babc1135",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-final-pay-penalty.txt": {
+      "sha256": "7bf880d5f98669b97705cee42bc59828a2e3eed6503effa11beea93346cf2325",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-final-pay-timing.txt": {
+      "sha256": "39b83a6fa75f63cb4e4f39623986ccf61169cecfdbb1606393de9d4d8b1de0be",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-good-faith-express-covenant.txt": {
+      "sha256": "9dd4c47cb50c02f286150b0d650a36012d818e11fc2c41998504015c5cd69cad",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-handbook-read-as-a-whole.txt": {
+      "sha256": "f2ae58cff0f8de0079ff51e52d06caf40aebbbea4dc978608430afd29554d43d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-handbook-scope-and-disclaimers.txt": {
+      "sha256": "9aedf0abff055eb8dad25a9548af231e09a89fb834a19bcdce90dffcb4d3ba1f",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-handbook-termination-procedures.txt": {
+      "sha256": "90c0c72e3d99122c4d1251f85c3def7e73249bed286cdbc6c5253ac1d1747fa9",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-long-arm-business-transaction.txt": {
+      "sha256": "e962d830bad580abf47f1c5c5799fb2a681b23381ca10da641e45b97b330a994",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-noncompete-adjudication-and-law.txt": {
+      "sha256": "b472c32a988e72a537ba7be3f0bb22b0e8ef6d7b4c2860403e3752f77d4ac192",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-noncompete-and-nonsolicit.txt": {
+      "sha256": "e168cab3cb7ae655869191e7ee0bcce8bc1212ff0a10bb77928cbd162c0f18df",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-noncompete-choice-of-law-scope.txt": {
+      "sha256": "b472c32a988e72a537ba7be3f0bb22b0e8ef6d7b4c2860403e3752f77d4ac192",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-noncompete-notice.txt": {
+      "sha256": "ae5d5720a779ae898db94660a3fb0b328b0d6a59f106cecdbbaf5a06f2841a62",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-nonwaiver-choice-of-law.txt": {
+      "sha256": "b7718a703057ade55f8e17e4da04399edbe30c4abb5812461279c65ca317c6ee",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-promissory-estoppel.txt": {
+      "sha256": "0eef7895b7ed66e38d3f5624208c96951c94c144918378c8ddf75e09a44ca9aa",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-public-policy-discharge.txt": {
+      "sha256": "473b9dda822b28f8fa57c4d7073e31d4cee6185494fac9c49e50cea0a7bbd04d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-public-policy-self-defense.txt": {
+      "sha256": "f039dff6a0506faee43e6b97df8deda500c54e54b4a1df7162236a2c2baa8376",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-restrictive-covenant-confidentiality.txt": {
+      "sha256": "294c3c7cc565081b8d339917cf6815af9b2c3132bea7377afa70775fd8b93b71",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-severance-classification.txt": {
+      "sha256": "49f2c97727674ebb2b04985e9e88f0f97b65adeb40bdb645cdd685fd14c59e0c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-vacation-pay-nonforfeiture.txt": {
+      "sha256": "456408eb211884dc62577c9b7e7eb79ff4b2a520ec8bd06c198a06b531639c37",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-void-covenant-remedies.txt": {
+      "sha256": "b41c1486116c923f0523a6a6ff138ccf6f04829dace22d6f2d413706649f299b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-act-employee.txt": {
+      "sha256": "ffcb74a2717ca19b80553dac4aa2ef4abcb28e2cc9782782f177a38e950c9dae",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-act-employer.txt": {
+      "sha256": "eabdc32b6d646a98b23fb3c246a4e666916f6d4a0bb7e32ac40e678dcff96f68",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-administrative-cap-2024.txt": {
+      "sha256": "68b2e7f8abad53c741284415cf77b5cefcac55f9940d01b6dbb51aaa8a4de6e0",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-dispute-fees.txt": {
+      "sha256": "8145cdaee3a2687469950869952d5c6915d3615294f7eedacf490fcd44f30286",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-limitations.txt": {
+      "sha256": "285924e718ce21ab6a28fa62ebbe03da338773d615ec4a1854f84d62e1ae92c6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-retaliation-protection.txt": {
+      "sha256": "e998f4acb119be016c9a100dfdbe21b9ab1dcc60030b79dbf6da3934d32150fd",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-retaliation-remedies-2024.txt": {
+      "sha256": "62fabd60f12789c59446a4ca6b3f6618a3c34086c603437a0f04d2fc30069a53",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-rights-nonwaiver.txt": {
+      "sha256": "b7718a703057ade55f8e17e4da04399edbe30c4abb5812461279c65ca317c6ee",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wage-suit-without-exhaustion.txt": {
+      "sha256": "22a007a939370f6ee771449294a09ff3fa1034e23e3c6cc83f99b86b6b6a8e86",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/employment-wages-earned-and-payable.txt": {
+      "sha256": "4e80f3e35186b734c9672866c5af19e489b32ae04e47fc0d59a5c41fbf084a05",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/personal-injury-comparative-negligence.txt": {
+      "sha256": "e7f111246c37e4890a3807685439ad8c1b3e858a42631618575320a9084c3cb6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/personal-injury-exemplary-damages.txt": {
+      "sha256": "5fb77f9a3911fd65f30c00821b3b09e8e9fbc463244a892d6924ab1842308b48",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/personal-injury-noneconomic-caps.txt": {
+      "sha256": "029501367452de50167ef5dd9f5d38b1db4865231da13f796b2cd8ec6491731c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/personal-injury-noneconomic-loss.txt": {
+      "sha256": "b272f6302a7ef97a9cce46322566f3360481602880796fcdcf741d97a74b8518",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/personal-injury-physical-impairment.txt": {
+      "sha256": "253051ddda21b047a588776202a66694dd14463c4a6b1aaa17b0734a5dab88bb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-appeal.txt": {
+      "sha256": "b7439fe3801691bd4489b17f9d02d91d1e37daa3d6143ae76d478104fe915d79",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-attorney-appearances.txt": {
+      "sha256": "6fb02330c207d614e3becf263ccbb6b364ad5f629ff001d6e4cd2ea1473e3632",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-civil-jurisdiction.txt": {
+      "sha256": "7831e858947c52b31c1245a60361ea1ae2746f8a01cca13587f223cfebfadee6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-forms-from-clerk.txt": {
+      "sha256": "be40c7c472160c9da26468e4e5c5a48ea8c411878f7257d2b3a9f25fb6c06722",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-hearing-schedule.txt": {
+      "sha256": "8a8e1bd5bc7c4e3993993c41592004dd9693a61ce703dbc6b127110602a130ea",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-injunctions-and-specific-performance.txt": {
+      "sha256": "1a0986b21e99ec2c1974ecae42a2ae6528f6f86c3115ae98e384ea812f144a7b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-jury-trial.txt": {
+      "sha256": "df9abe4fa56ec6de9242ee8ea0b2d0c10bf111dfa5b74c159c36406744527980",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-over-limit-counterclaims.txt": {
+      "sha256": "5ce4c3ebbfade9bfdac631acc27ae265c9dc240e26f025625b77dd42fccd182d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-plaintiff-docket-fees-2024.txt": {
+      "sha256": "f02f16e7a5cb417b690a92ef40470708dcaef0fe4318094327db20c3004fbb9c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/excerpts/small-claims-trial-procedure.txt": {
+      "sha256": "0ac10bc80ac8e652a6e6ca3a9267935c0f095dde5b0334e65817287be95b584b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/forum/county-court.json": {
+      "sha256": "c8e3f18c4d099ad8bec96b9656cd3f4d52b7c0a98656b163ff440ffdca08f790",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/forum/district-court.json": {
+      "sha256": "9a9857f492b5589cd394f86c9c0b1e52c4df8a7bd30e22ddd758b88f53f3186e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/forum/small-claims.json": {
+      "sha256": "aa8d791911234ebae837abb727d4098adc5c098f265037b84e85f5678542200c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/law/consumer.json": {
+      "sha256": "85fe73b46fee2b32015aeb445e5fa7b2510c129ff1d7dc07005318f79c7ea5de",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/law/contract.json": {
+      "sha256": "cbd98a0807bf74b9629fc34584ed08e3a68ac6647bd4ece935168241af7f6ec3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/law/employment.json": {
+      "sha256": "5b370f73db15d50fea94eb9a76f304e7f92f2653bb62bc2b03c8a68bbb7f7f41",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/law/personal-injury.json": {
+      "sha256": "a6290f24f42e22e75342ae731157f1de6724ee2783c89d91f749f3aa609a5f15",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/colorado/pack.json": {
+      "sha256": "52fefe75d86f0794bbd1aa2b068ff3461cd75a210017691663baa45533712e6f",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/README.md": {
+      "sha256": "41c4588d7a99e933742e8f46098f30f74203829adfa172f7d8eb495ebd9d84b1",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/caterpillar-complete-diversity.txt": {
+      "sha256": "702f1c5772792f929c56174a9e13aa55bb93dacb82317a8be8ac0a0237f551b8",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-1.txt": {
+      "sha256": "4033f85ee381c9d5e6d5bc550cef35536170c45d0565d3a66f56123b5949cd79",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-10.txt": {
+      "sha256": "52a2158c1fc08aa2caf6ebf505fd21abc9facee40a56a2c834e3d34c05801778",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-11.txt": {
+      "sha256": "c40acfc56b8acf6ad85ebb01fcbcd72d34b41386568f3d4e8eba57b657e738ef",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-12.txt": {
+      "sha256": "991bd0b24568a5797147ea65f6ab8df5a8e918ca99109fba15fd009cd1151aa3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-13.txt": {
+      "sha256": "bbdef8c9039366f31848b93c81496891a0112afb1151bd4ab88e372aa014194a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-15.txt": {
+      "sha256": "192288ab6549afcffe431127582d8972732497f183a73dd6397dddc0dbd4d5bb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-16.txt": {
+      "sha256": "41e69585a32c6a8d2967b6a23898dc8cbe590b227c5e414b9fea34631898979c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-2.txt": {
+      "sha256": "719c9fbb0155512a9b066c31181019d58052d64cf692f0ea1a4bd6720be8d95e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-26.txt": {
+      "sha256": "65038bb6fec8f2baa948c9fbb7237ba1aea440f1d00249fd861fd0b9d4b51892",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-3.txt": {
+      "sha256": "45211ceb0b88379452135a1e4f6b31be4b5cca4b81769f82a7052d1cd751f155",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-33.txt": {
+      "sha256": "2d3390210d50a6310baa71367f681d8f61ba438810a1252ff53b122ac476e477",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-34.txt": {
+      "sha256": "637864d2fc1dae85f16ca56d1b66e0ec9e40bc1202680752973e3d7adf725846",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-36.txt": {
+      "sha256": "94377942490ee2cf173097bcbc6930dc9f1ec38a04137725f05442908a53fabb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-38.txt": {
+      "sha256": "e8dccfa1b49f4d4bf3ad9c9e4eb9d6a86c170d332765ab70ef6202a2460371a4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-4.txt": {
+      "sha256": "289bd04626aabe314d2c0b115e467eb9ccddf8185060b013d4cb5c2d341ea2d2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-5-2.txt": {
+      "sha256": "3948a2e43f83cc00b93f25ae26dbf06671a76a3f2c4af6b649a533b67fff7775",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-5.txt": {
+      "sha256": "7e561b3d024090685bee9f37a73586c4915581d2e8f08c8050e7807144604fb4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-54.txt": {
+      "sha256": "1582fd3823ee4b531840f9f94253a64ba1193fc674064aca097c1a5d0ffa41a1",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-55.txt": {
+      "sha256": "6ba1a4ad8fa729a08c7e689d0e2bb209b3ea358e3f81380a1637f45a88d3cb2a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-56.txt": {
+      "sha256": "0f223ff842133027cfbd04ce50ad8aa37390b207de328ba0e878cadf7e86ef88",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-58.txt": {
+      "sha256": "941f898aedea9314b9f96402b553361d614c51ddd44ddc285881fc867996795c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-59.txt": {
+      "sha256": "4007fdef4ff8c37b8c26edcf783f6024922134c39a2e6945fa123766560aba43",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-6.txt": {
+      "sha256": "711233fb8e4eaa38426559ed397bb5d6be9525ef9dc00ec6053ef789ae77d8a7",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-60.txt": {
+      "sha256": "f26e7e24cb4545834387fa3b61a62bd564c17ae8256246384e88f48498186b78",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-65.txt": {
+      "sha256": "fba814ae3f881e93ed23ccc18929ea80e32e47e38bf88f789dd32e5dcce406f4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-7-1.txt": {
+      "sha256": "53f4a2bf0df0a6c174929229dbeac1d3d18e835a163ce8b2c5ccdf1c83a9c62a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-7.txt": {
+      "sha256": "46b6d3597ab71345c1b3bb1eee6aeea97a564a7b5e693b14f3032c64b8e6ceae",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-77.txt": {
+      "sha256": "823a8c45649f91b5621356ea9f88792116dee5afe4d1a41906e092de019ab9de",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-8.txt": {
+      "sha256": "79198eddb2ffead77780cf3f75c89484f77989d32141760dc49b2c9a77d6979b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-81.txt": {
+      "sha256": "3a93e11f9d73e63d8f44111aa3228a6c220c64cdcc5141cb4949887b608d1e03",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-83.txt": {
+      "sha256": "929153b10e736277c01303c3bc43d895a2eac2afebb261209b24bb62bcbe462a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/frcp-9.txt": {
+      "sha256": "74bba8cab0b913eefe5d26588bb18f1930a52795b1b24a9640abedfdcf3f1cde",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1331.txt": {
+      "sha256": "deaa6d810e3a632ba1740048cdb12be2ed36211ca3ed8d643b8988c729314508",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1332.txt": {
+      "sha256": "39fc9bf794a1b59ecb103dd397fca2229b279b94ebf047bc8c0147337eebdfbb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1367.txt": {
+      "sha256": "66664ab17a92cab57f7766912bbaad823ef388c423c7431a0101aebab4d83e39",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1391.txt": {
+      "sha256": "f8d5232e82ce0bc67e31ffdb5862e2681f7690d4520451b73114d3f8023254dc",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1404.txt": {
+      "sha256": "7a868efb9dfbdf6977e4361c597da96de0dae59cf3adbca07965b3036c4a0cf6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1406.txt": {
+      "sha256": "854c89aba41f4d93c6581a2da58d8a2822e28a0a716943929f0d680dcfedc044",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1441.txt": {
+      "sha256": "83259d0d3d7507e2dff152b839cd6ccf04d673b1b81473295cbadcc142ce04e5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1446.txt": {
+      "sha256": "28586ed025d4d295a17b2f6483e4e2011bfd6bf609e52ad49de69637925e10cc",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-1447.txt": {
+      "sha256": "bab7bb0f4a23fe0b1cd1bdd6d521b1826169fe6cf31b44f4b411693bb80e54f1",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/excerpts/usc-28-85.txt": {
+      "sha256": "5369394f7c513a4d661831885506570257987d8207c9d7607f4082defc3bf3f2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/forum/district-court.json": {
+      "sha256": "faf26b1d7d4e99ae45d2015585180d7325c7417a9001e36ca301d63fe5b2e784",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/federal/pack.json": {
+      "sha256": "3d11eb18a470e94b3d6e00835ae57a5a16534ae3a266e1ae78c1d06d3bf5f5b8",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/README.md": {
+      "sha256": "e0b2af0cb91e4dbebfde3e5753d156614bf8f88c858b1eea939fb3809dfe9e5e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-01.txt": {
+      "sha256": "a96ed3498d867b3f0bd68c9ba4fb6109163922dbfae13081a1781769f182bf47",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-02.txt": {
+      "sha256": "6c8fe88c4885a2f1d826f853876a7133c4adbb265485c657a5629accea79dc53",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-03.txt": {
+      "sha256": "b00519e2014163e653da6d12bb6d41d12408b9c64478acfb5e4409bb57aafffe",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-04.txt": {
+      "sha256": "a09b1aee6127d716f621f11e5eebbd32b17207eaeac49c7c94fc8c219cd98cd4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-05.txt": {
+      "sha256": "cb4ec8cda29174187b545c6909aeb75be6d49971412459542760aee74f107b2c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-06.txt": {
+      "sha256": "d15bf142b45e11c7898da2b0283847c1dff8bf5e7c5707daf9a2a272bd319223",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-07.txt": {
+      "sha256": "cfe728cc87b739291a77011525b151001d2d4ff11fe83e1c2f492c7e7e5d63fe",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-08.txt": {
+      "sha256": "c837a31dfe69497796a151868680dc2a1ee50d0a6211464af14b3a826c10d2f2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-09.txt": {
+      "sha256": "39454e878b323cd9f79b489625b0d7b656ed3f490a81f3f5ea0dc99812ce4578",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-10.txt": {
+      "sha256": "5cb4bea893f54e1aa58c49b2769c6e6bb18ddaa328a5d948ffaec82da6e26c35",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-11.txt": {
+      "sha256": "a3ec0e75558165b7ba4e52ddd4a18fba6d6255e7cffe5a2b8804f3bc2ec99bed",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-12.txt": {
+      "sha256": "5773a3643c1f4732b8b2057191c842db8fe929c1f546294dda86ac00fa43befc",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-13.txt": {
+      "sha256": "a8d102f04cc5210a8e9c3bd7cb785c2b1ea488f839e830a0fb101243c1aea84a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-14.txt": {
+      "sha256": "0ca7e6a265880755cf1014213354fd2e524285fb18f6a7ac072ca5883198e9af",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-15.txt": {
+      "sha256": "2a04b31a8e7fab6020ad349bcb2a55b2fd768e85362e345b75e9f48ec6b4b489",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-16.txt": {
+      "sha256": "aa4af8937ff445ce12a3c9809b6b47965cbba7e3edffb69ceba9cfc44aa8a52d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-17.txt": {
+      "sha256": "75a1cf0a732053011532e17941ad428a50cf4373d1700e5241dc0995cc34d1f0",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-18.txt": {
+      "sha256": "8cb161e398cd56eb7c88874853c7cd9950906f6668a0a28ea083cdfa82fc0b2a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-19.txt": {
+      "sha256": "6d39beaa566b26161c58ee2d458f53ef9209ec5672ddc3d9725bcf4108d64a31",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-20.txt": {
+      "sha256": "d7a286b694081a5a2193d03d9286a663ff5be1bb475296f3cacff495aed117bf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-21.txt": {
+      "sha256": "f27cfd5288aa6cc27c1d07a82fdb577106626d1392dfef379016861dd623c20a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-22.txt": {
+      "sha256": "df40d9213c27fd9a6be55bc34d32a6d3aa2a8b04ab075d8c0cddf2fd1d3a4cf1",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-23.txt": {
+      "sha256": "d7793dd94dc437a0a666e72affa17902361d9cccb011572de4775427a75c7ee8",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-24.txt": {
+      "sha256": "e59d7a06b6614f43d43d057868c9b1959af1f78d83283e6b13f7134d74cb457e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-25.txt": {
+      "sha256": "82bf0bab91de8cd280691ef5d1d7d36489618f34c80f9707409a9e9c459d1603",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-26.txt": {
+      "sha256": "8fa938f6c328d3df3de393d94f0f6bd7836e3f609ffb462fc92b0bc95482e660",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-27.txt": {
+      "sha256": "cd5667eea1e7a9b2319285781d640b65a50d58ad131bd77822ccd8a90ee1821b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-28.txt": {
+      "sha256": "e2d6fe68891e4019208791b57793865dfd5825f5d301fd91d0ea37103cc7cf6d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-29.txt": {
+      "sha256": "d1b55ceff63d4263cc5dff6506b5e50971c1a68ab3ee2a8e856114d6f1e638c2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-30.txt": {
+      "sha256": "d0bdb19a533a6d6f23573bc75664861c4123c69a3dbbd273eec90dc776895be5",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-31.txt": {
+      "sha256": "449d672d7ee6e6bba4fa6a97637e613eaf46c8f970a3ee704ba5dd80c5b01830",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-32.txt": {
+      "sha256": "c9562dd99c39296893c87c2b6b0c5a495f8bb45adfcc4c80f58b2276c4fb7442",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-33.txt": {
+      "sha256": "c92b9c3fc95283284a09b6dadc06a9d5b79d413d2df16455b3dd4e2e237fd3ce",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/excerpts/rule-34.txt": {
+      "sha256": "ff950b3cab9c213f55b64a9cac6101489302af670249c7246ebe3df17aec49ff",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/forum/employment.json": {
+      "sha256": "adf79d2ab542932322ea3aaddf3404501297ab8b289e6ba782600b3f0ed2cf9c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/jams/pack.json": {
+      "sha256": "ea663e660c39e5d916f88d8574253f579418f1b3e665a95bbbe7e46515a73e16",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/README.md": {
+      "sha256": "0bf0b636c2e79c42f713dbfb3e5d6722f17846112872bd5d9f5b8443661890cb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-acknowledged-mail-answer.txt": {
+      "sha256": "878e9f11cfd9f1b570072af59544036cb674dce857c3a5642bf4df368854998c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-acknowledged-mail-service.txt": {
+      "sha256": "878e9f11cfd9f1b570072af59544036cb674dce857c3a5642bf4df368854998c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-affirmation.txt": {
+      "sha256": "b8c0679978784de1ab4f680a6f110a67f98d0457203490428fb8943c09b3a625",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-answer-content-and-defenses.txt": {
+      "sha256": "dd2f0027f4d7e1dbeba51ceb8a0e1fee7f2e9464173e4ec4d937ffc7c6482a37",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-answer-reply-and-pleading-service.txt": {
+      "sha256": "b30e58d49ad5b3992231a6a3300086e19524be6563d8a8fccbf6d5aa19ef1841",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-appearance.txt": {
+      "sha256": "bf58d1026c5cc144fca99590dd713c3ccc3607956747b024cbd2bd810a82ea51",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-change-of-venue.txt": {
+      "sha256": "35f7108f84879afb356addbaac290504c5b427af38e16dc49f75174fa9d566fb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-commencement.txt": {
+      "sha256": "68787c617ca16bf08be57288742d26f7f7b50858a4fa4d4492829c2d3cf7a820",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-commercial-division.txt": {
+      "sha256": "0498c46f86b8fcd30540be54c02427f9a6082cf1dd1d88486d0a96ba3cc08046",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-consensual-e-filing.txt": {
+      "sha256": "2131f14af0b1fa3d0a4c3eb3b766efafe9e1433694e37516a97b9068c1b3841d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-consumer-credit-default-notice.txt": {
+      "sha256": "5845e6605e82628c3059fe5ff2ea420624a5dda911025bb15e6ae7784746ba3d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-consumer-debt-summary-judgment-notice.txt": {
+      "sha256": "75a3542a2542c50ba997ebef73c8035523f4025a521300fcd8afbf1511733f01",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-corporate-service.txt": {
+      "sha256": "2ccfff030a2cfc0bb771ed84c316f23a1831cc56e89ad5069f1d1ae9a51836a4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-cross-motion-length.txt": {
+      "sha256": "9bb9e84b23a3f9ea5d9fd613fede571baea4916cdbf2e672726c7f3e39037593",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-cross-motion-service-schedule.txt": {
+      "sha256": "19874353897648ebd7bf5cdce8601905da2322e374db92dd9815a48fa21fd218",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-day-counting.txt": {
+      "sha256": "665ad631b012b9267e092a16575d7b97ec9c1495c7521f06d1d38d0d46338aae",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-default-additional-mailing.txt": {
+      "sha256": "91055787b1c5639cffff868ace3979dff3add287ac23f14c5978ea7c45d7e17b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-default-application-and-abandonment.txt": {
+      "sha256": "91055787b1c5639cffff868ace3979dff3add287ac23f14c5978ea7c45d7e17b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-default-application-notice.txt": {
+      "sha256": "91055787b1c5639cffff868ace3979dff3add287ac23f14c5978ea7c45d7e17b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-default-proof.txt": {
+      "sha256": "91055787b1c5639cffff868ace3979dff3add287ac23f14c5978ea7c45d7e17b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-demand-for-complaint.txt": {
+      "sha256": "b30e58d49ad5b3992231a6a3300086e19524be6563d8a8fccbf6d5aa19ef1841",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-disclosure-motion-conference.txt": {
+      "sha256": "4b5d945ae97aa29174a850b24c47baf14d67e2eb08a0f2921886121289cce531",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-dismissal-motion-pleading-extension.txt": {
+      "sha256": "26561e17ae7aa83fbb601b68ea33bdbaf78cd6bc3434b3f6e863d65c878edf11",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-dismissal-motion-preservation.txt": {
+      "sha256": "26561e17ae7aa83fbb601b68ea33bdbaf78cd6bc3434b3f6e863d65c878edf11",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-electronic-bookmarks.txt": {
+      "sha256": "62b65206f6caa43b07f12937bd22d319ed1adf75dc1d86deee46622af14faa12",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-electronic-filing-and-interlocutory-service.txt": {
+      "sha256": "c996719d88625150dba2943014cb21e43c8240352537d62b1404e9a585803018",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-electronic-notice-of-entry.txt": {
+      "sha256": "48288df7402f27ecfef44d26eb52f7362e1cb26faf2ffd4d5897213b85d3fee9",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-form-of-papers.txt": {
+      "sha256": "1106a8c12efa349780ec5884259e77cfdc032cbf3443c4816bc9ed7a36eea923",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-governmental-subdivision-service.txt": {
+      "sha256": "2ccfff030a2cfc0bb771ed84c316f23a1831cc56e89ad5069f1d1ae9a51836a4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-llc-service.txt": {
+      "sha256": "57b2c35215540d6840d47e0efa206ccb494ff6df0878a34c980d6f5e5088fd05",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-mandatory-e-filing-exemptions.txt": {
+      "sha256": "7ea46d3b14b9407319d0e2f8db3b73c3bf60ec1d79902c7fb698ab2252ad89ef",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-mandatory-e-filing.txt": {
+      "sha256": "7ea46d3b14b9407319d0e2f8db3b73c3bf60ec1d79902c7fb698ab2252ad89ef",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-length.txt": {
+      "sha256": "9bb9e84b23a3f9ea5d9fd613fede571baea4916cdbf2e672726c7f3e39037593",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-notice-and-papers.txt": {
+      "sha256": "525f556c2df8535d40e37d99b6436aa2090d4eb5aaa7df5b4af88d02575bba0c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-papers-contents.txt": {
+      "sha256": "7d1d046612c595f4cee73ed37130e29609ead64e861331bcdf5ff9c755e07eb9",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-return-and-filing.txt": {
+      "sha256": "023da44678ec7e579b63f3728206b17ab2958732650d8840c8ed3140397d6980",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-service-schedule.txt": {
+      "sha256": "525f556c2df8535d40e37d99b6436aa2090d4eb5aaa7df5b4af88d02575bba0c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-motion-word-count-certification.txt": {
+      "sha256": "9bb9e84b23a3f9ea5d9fd613fede571baea4916cdbf2e672726c7f3e39037593",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-natural-person-affixing-and-mailing.txt": {
+      "sha256": "131ed857c8d9a0424fb32b758219c897048b3763557ef12df98db5eef80402b6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-natural-person-delivery-and-mailing.txt": {
+      "sha256": "131ed857c8d9a0424fb32b758219c897048b3763557ef12df98db5eef80402b6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-natural-person-direct-agent-or-directed.txt": {
+      "sha256": "131ed857c8d9a0424fb32b758219c897048b3763557ef12df98db5eef80402b6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-out-of-state-service.txt": {
+      "sha256": "45394177e028d6b32fd393a82a20287043aa7c3279f9bd36037730b34fb331cb",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-part-202-filing-identification-and-format.txt": {
+      "sha256": "e4928dc5254861f21f85875f4288ae912a8cde5f7db328caaf0633e1a3395149",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-part-202-scope.txt": {
+      "sha256": "c97873a8f552822c952bae3031f2bf6ccd43cfd69db95baa16e874aa69c53cad",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-pleading-amendment.txt": {
+      "sha256": "fa57039fcd218c150406c1e9916c249fddbfadaeefecc7dcd19001ab68116516",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-pleading-verification.txt": {
+      "sha256": "bff96197ed50de421d70ef5d03f9a22277860fa580804e66580daed5254b00a4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-proof-of-process-service.txt": {
+      "sha256": "a5176d3fb2f009375b9c6682e3ac8a954cdb7aef6b6221d76fee9eda608b3b85",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-reply-and-post-submission-controls.txt": {
+      "sha256": "2f3d460dfa9f723e13d9cab92b4ae4bc4debb6c97ad630b4ffc1010924c53221",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-service-of-papers-time.txt": {
+      "sha256": "7be2f1be0fcd507cbb55ce40508e9cc030f3503b64f664684cc2c4cb72faeef4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-service-of-papers.txt": {
+      "sha256": "7be2f1be0fcd507cbb55ce40508e9cc030f3503b64f664684cc2c4cb72faeef4",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-service-period.txt": {
+      "sha256": "466cd750f3ea89d878ecd994652d0ffc0b44e6d368ac4f3d44d4df5b69dc887d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-special-venue-grounds.txt": {
+      "sha256": "0f2df882e1ca44d8194310533bc77a8a84cad132cf490e81d6f5b0c95e9d4d7e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-statutory-holiday-extension.txt": {
+      "sha256": "63487df75b7314d2795d2789867d8bce1c11a0b7598cb64d9110e3d8da1fc860",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-statutory-order-to-show-cause.txt": {
+      "sha256": "525f556c2df8535d40e37d99b6436aa2090d4eb5aaa7df5b4af88d02575bba0c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-summary-judgment-timing.txt": {
+      "sha256": "75a3542a2542c50ba997ebef73c8035523f4025a521300fcd8afbf1511733f01",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-summons.txt": {
+      "sha256": "c5e26f5f9a45ee99040882716f3b3a56f3f586df2d9b1ef46f7af8d9c7be0bc2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-uniform-notice-and-conferral.txt": {
+      "sha256": "7b94d3aa31929135f52cb1e7b1c7f3f218de19c6c99db49d3ecec09d58750b0b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/forum-venue.txt": {
+      "sha256": "0f2df882e1ca44d8194310533bc77a8a84cad132cf490e81d6f5b0c95e9d4d7e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-debt-interest.txt": {
+      "sha256": "72511b951a400d71f2bf155c9626f9ae9c4c604bfcbff06c4925bdc3d4f49761",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-false-advertising-private-remedies.txt": {
+      "sha256": "5ef92e7ba57d9381c2c0724a62291f15d40dbbfb7d5ae77c0c5cbe0c4167baa9",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-false-advertising.txt": {
+      "sha256": "75cbb549f86579ff436f2b1c33f43dc070af8b512e3e35e5a1b6d77e450e6117",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-fraud-limitations.txt": {
+      "sha256": "5ecac36dbbdecc993cff103ea4d229eed04a362a84655e25d714202f3d52791b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-abusiveness.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-enhancement-and-fees.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-federal-compliance-defense.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-media-exclusion.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-private-deception.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-prohibition.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-public-enforcement.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-section-349-unfairness.txt": {
+      "sha256": "d29d4b76083ccd872a308b9d20b94cf7704633285f00c723c001caef4a2b193c",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-consumer-statutory-liability-limitations.txt": {
+      "sha256": "46facd9fc7a8fe9da3ff0ec20a87dc6a8f30f7203cd1316ae6bec1d7017c9a6e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-breach-elements.txt": {
+      "sha256": "86f79f4b6b20225335a60e0456ecf2378576342260638b4c7a1a4f5e4e6e05b7",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-choice-of-law.txt": {
+      "sha256": "ed01dd6d3261925c15872980f8a6682391dcf2720e93ede8499a7286121c9a38",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-implied-covenant.txt": {
+      "sha256": "d91d74c7541da57c3633d2eb72fd0efb078cbe9954ff44c074676e16c7e02c1f",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-interest-accrual.txt": {
+      "sha256": "07f3e0131c4e234678dd5103a11672cfd749fa0b161271f7af22f73377764889",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-interest-rate.txt": {
+      "sha256": "72511b951a400d71f2bf155c9626f9ae9c4c604bfcbff06c4925bdc3d4f49761",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-limitations.txt": {
+      "sha256": "5ecac36dbbdecc993cff103ea4d229eed04a362a84655e25d714202f3d52791b",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-mutual-mistake-reformation.txt": {
+      "sha256": "86f79f4b6b20225335a60e0456ecf2378576342260638b4c7a1a4f5e4e6e05b7",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-prejudgment-interest.txt": {
+      "sha256": "07f3e0131c4e234678dd5103a11672cfd749fa0b161271f7af22f73377764889",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-writing-negotiation-fees.txt": {
+      "sha256": "2998b4111fcc3b1b895d94d9b586163417be7b63c0cbc8825dcdeb29767d3b6a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-writing-one-year.txt": {
+      "sha256": "2998b4111fcc3b1b895d94d9b586163417be7b63c0cbc8825dcdeb29767d3b6a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-writing-real-property.txt": {
+      "sha256": "80d442c73fbba5deb3a27cb8db9402142f1b1a9a3e037139ecc1fab2d44b8260",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-contract-writing-suretyship.txt": {
+      "sha256": "2998b4111fcc3b1b895d94d9b586163417be7b63c0cbc8825dcdeb29767d3b6a",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-article-6-coverage.txt": {
+      "sha256": "b88495fa542debc52dd74846c19b64e2de5fb157b4a6257b617bd3e93b139801",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-article-6-limitations.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-at-will-default.txt": {
+      "sha256": "dd1d64d7a3d3b33ee5639d801b2008a8f0565e508149e232fa4c0f789e7bf4be",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-cannabis-impairment-and-exceptions.txt": {
+      "sha256": "89ea7a041cc773b8539034d43a8d00f27b30ab575728367a0ab49595d919c49e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-clerical-pay.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-commission-pay.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-commission-terms.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-disability-pregnancy-accommodation.txt": {
+      "sha256": "068c8c07fa3c3efddc4490fbdc72692849c3d77d8810a69b7e1080dc8d0b0aaf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-discrimination.txt": {
+      "sha256": "068c8c07fa3c3efddc4490fbdc72692849c3d77d8810a69b7e1080dc8d0b0aaf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-disparate-impact.txt": {
+      "sha256": "068c8c07fa3c3efddc4490fbdc72692849c3d77d8810a69b7e1080dc8d0b0aaf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-equal-pay.txt": {
+      "sha256": "6fa08d8adcff9f56ba345d1bc42f3da175bded8cef49faf7a82c4f6ec1fbb9d2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-final-pay.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-harassment.txt": {
+      "sha256": "068c8c07fa3c3efddc4490fbdc72692849c3d77d8810a69b7e1080dc8d0b0aaf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-hiring-notice-remedies.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-hiring-pay-notice.txt": {
+      "sha256": "d982edf252a9245ebdd2f38c2cc3fa382c2d92c0f1b9d2f350896a5405170b63",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-court-relief.txt": {
+      "sha256": "82944190f1ed4e6488fc5509f6a21f97e387a93a30ad79d01ab07d6c7a0d7a1d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-coverage.txt": {
+      "sha256": "ed462dd0d0a48d20323fdc10fe320f7a4765ca7e985eb762e90bc330a0110504",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-division-limitations.txt": {
+      "sha256": "82944190f1ed4e6488fc5509f6a21f97e387a93a30ad79d01ab07d6c7a0d7a1d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-division-relief.txt": {
+      "sha256": "82944190f1ed4e6488fc5509f6a21f97e387a93a30ad79d01ab07d6c7a0d7a1d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-election.txt": {
+      "sha256": "82944190f1ed4e6488fc5509f6a21f97e387a93a30ad79d01ab07d6c7a0d7a1d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-fees.txt": {
+      "sha256": "82944190f1ed4e6488fc5509f6a21f97e387a93a30ad79d01ab07d6c7a0d7a1d",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-human-rights-retaliation.txt": {
+      "sha256": "068c8c07fa3c3efddc4490fbdc72692849c3d77d8810a69b7e1080dc8d0b0aaf",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-labor-law-retaliation-civil-remedies.txt": {
+      "sha256": "12059018b26172f51c7afe57843f58e8aca0bfdb8ce2151c51dea9fa23a8c3b6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-labor-law-retaliation.txt": {
+      "sha256": "12059018b26172f51c7afe57843f58e8aca0bfdb8ce2151c51dea9fa23a8c3b6",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-manual-pay-delay-first-violation.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-manual-pay-delay-repeat-violation.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-manual-worker-pay.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-off-duty-activities.txt": {
+      "sha256": "89ea7a041cc773b8539034d43a8d00f27b30ab575728367a0ab49595d919c49e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-pay-frequency-classifications.txt": {
+      "sha256": "b88495fa542debc52dd74846c19b64e2de5fb157b4a6257b617bd3e93b139801",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-pay-notice-changes.txt": {
+      "sha256": "d982edf252a9245ebdd2f38c2cc3fa382c2d92c0f1b9d2f350896a5405170b63",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-payroll-records.txt": {
+      "sha256": "d982edf252a9245ebdd2f38c2cc3fa382c2d92c0f1b9d2f350896a5405170b63",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-payroll-recovery-deductions.txt": {
+      "sha256": "0a2dcecd91baeeb5467478acee96fefdeef85c3fe03f99e5b53feef768c085df",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-political-religious-communications.txt": {
+      "sha256": "89ea7a041cc773b8539034d43a8d00f27b30ab575728367a0ab49595d919c49e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-protected-activities-remedies.txt": {
+      "sha256": "89ea7a041cc773b8539034d43a8d00f27b30ab575728367a0ab49595d919c49e",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-railroad-worker-pay.txt": {
+      "sha256": "074ffa7c413813ef1f1621e8f1dd573e8ecb86965cfb29673d0e05b738a38956",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-statement-remedies.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-termination-notice.txt": {
+      "sha256": "d982edf252a9245ebdd2f38c2cc3fa382c2d92c0f1b9d2f350896a5405170b63",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-underpayment-commissioner-remedies.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-underpayment-court-remedies.txt": {
+      "sha256": "3b5b813bb01fc37fe17143dcca7768ba474021919f6650146a9f8ab4b845d9e3",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-wage-charges-and-nonpayment.txt": {
+      "sha256": "0a2dcecd91baeeb5467478acee96fefdeef85c3fe03f99e5b53feef768c085df",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-wage-deduction-authorization.txt": {
+      "sha256": "0a2dcecd91baeeb5467478acee96fefdeef85c3fe03f99e5b53feef768c085df",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-wage-deduction-transition.txt": {
+      "sha256": "0a2dcecd91baeeb5467478acee96fefdeef85c3fe03f99e5b53feef768c085df",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-wage-discussions.txt": {
+      "sha256": "6fa08d8adcff9f56ba345d1bc42f3da175bded8cef49faf7a82c4f6ec1fbb9d2",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-wage-statements.txt": {
+      "sha256": "d982edf252a9245ebdd2f38c2cc3fa382c2d92c0f1b9d2f350896a5405170b63",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-whistleblower-civil-remedies.txt": {
+      "sha256": "8a350ec6db177427e5a7142a47d5c13d945b3be1632d397d6ae8ad3142bfa353",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-whistleblower-protected-activity.txt": {
+      "sha256": "8a350ec6db177427e5a7142a47d5c13d945b3be1632d397d6ae8ad3142bfa353",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/excerpts/law-employment-whistleblower-public-disclosure.txt": {
+      "sha256": "8a350ec6db177427e5a7142a47d5c13d945b3be1632d397d6ae8ad3142bfa353",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/forum/supreme-court.json": {
+      "sha256": "6a8dfbd85dd7949885a76d7bd4387c843d80f147f45960c3ba0b6b19c6af7095",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/law/consumer.json": {
+      "sha256": "8d288eae873604c8bb94574f046a5422d700aaaad8a13d74eeb56dcb55ea1a77",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/law/contract.json": {
+      "sha256": "590a862abafa76263515cbfe0bf70c147d652129a8c2fe9c157058c7c7ef8c76",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/law/employment.json": {
+      "sha256": "76e38081d8a08f0e86e4bf3b489439ea2493dea874f0cf02961264c05f7a7cfe",
+      "mode": 420
+    },
+    "tools/jurisdictions/packs/new-york/pack.json": {
+      "sha256": "44a90436b20d6843ece9cde23b6a3d45c733835483e362291683336a427d23c7",
+      "mode": 420
+    },
+    "tools/jurisdictions/schema/pack-format.md": {
+      "sha256": "4f32b6b429bd6e28c2b15b5c42c3a7a5e5be87e11b479b671726c8ad207b24ff",
+      "mode": 420
+    },
+    "tools/jurisdictions/scripts/jurisdictions-core.js": {
+      "sha256": "b9d0b082b8bd8023b725b221543235b77491267ea87e699bdfccfb5061cd6cc4",
+      "mode": 420
+    },
+    "tools/jurisdictions/scripts/jurisdictions.js": {
+      "sha256": "79ea55cc65e79deac3b5791037fbbf134ba6cfe9ace35ba47742eadcbe00add0",
+      "mode": 420
+    },
+    "tools/keynote-render/DEVELOPING.md": {
+      "sha256": "4799563fa7c075b54416f8948b6d4f0bc7b6ccea8566eb30107abfe0dd440480",
+      "mode": 420
+    },
+    "tools/keynote-render/NOTICE.md": {
+      "sha256": "c1349b402bda1868c1d82367af4b504679f5e0a131f33301a776d50053f91bea",
+      "mode": 420
+    },
+    "tools/keynote-render/SETUP.md": {
+      "sha256": "9f887b661b8f73096a25472717e1174ffeec132dfca80a8048afa58f7fd478aa",
+      "mode": 420
+    },
+    "tools/keynote-render/TOOL.md": {
+      "sha256": "7dd5ff1f9bd725717a9329d88662781af18c1b7fc5234d06ab4f4316e947bc0e",
+      "mode": 420
+    },
+    "tools/keynote-render/deck-markdown.md": {
+      "sha256": "f3e5d4d584bdf08723b9829f58b03c5c71f53d23d44bec7fc76e7173b70dd1e9",
+      "mode": 420
+    },
+    "tools/keynote-render/dist/inputs.json": {
+      "sha256": "7cabaabab183817a7a97c2f21ce6e9a315362d52b464fda8377fe55edd17a840",
+      "mode": 420
+    },
+    "tools/keynote-render/dist/render.mjs": {
+      "sha256": "87c909f2dd4404dfda6c888d1e6284622e9dd396dec335af91b9950d08494a6c",
+      "mode": 420
+    },
+    "tools/keynote-render/package-lock.json": {
+      "sha256": "e852f394b14cead0511f00a833d451216043802fdd7aeb996ba6445a59dfaee8",
+      "mode": 420
+    },
+    "tools/keynote-render/package.json": {
+      "sha256": "684d36a103d6cdab1c642d3866bbc93efc00cefcce61b8f744315b3b4072d931",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/archive.js": {
+      "sha256": "16fa22a43b05db0f609f49330c34855d9e58b347f7317b1acfd7e4c17a5ed699",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/brand.js": {
+      "sha256": "3799e47dff042fa2242aa6602d992107cf1283c72fe488e7f30c9a5193e82bdf",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/deck.js": {
+      "sha256": "0c9005f1d8808a9290f0989aa2e87372f7338ac549aabb9933f886c705666c3f",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/diff.js": {
+      "sha256": "19edfa409ac3a3fef3248d9efa0ae0364ed3edbd7c98dae7527c4653bca45722",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/jxa.js": {
+      "sha256": "a6fbc095bf91ca45509a3b6cfca481a8a9ef35ff311817d521c38e828d09edfb",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/keynote.js": {
+      "sha256": "aa34a92b1bdfbac874d23ed3dc1b2c6c14cdaf42fffa620ac4b224af1cb10c7d",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/lib/markdown.js": {
+      "sha256": "232c38bc6e195fd5064a1d3b847ff21390c7d7184ad9451aae9c52c0584338db",
+      "mode": 420
+    },
+    "tools/keynote-render/scripts/render.js": {
+      "sha256": "650b85f78a51792f4df6c272e8e0ad94f8598ec3e39e4635347945566bb33bcf",
+      "mode": 420
+    },
+    "tools/knowledge-memory/TOOL.md": {
+      "sha256": "a9a5ae47f4b7caf26c8026e9d1e42d21536de7541ca1a9a913666bc8ce901586",
+      "mode": 420
+    },
+    "tools/knowledge-memory/packs/general/extraction_prompt.md": {
+      "sha256": "cdd36d6301dd939bfbcd233344627c60be6aad6a2281eb4c0d489435448a8dcf",
+      "mode": 420
+    },
+    "tools/knowledge-memory/packs/general/graph_model.py": {
+      "sha256": "b8f1fd5e6aafac23903ee5f21185dfafa9be36995cdafdfdb0547bf693f17cfd",
+      "mode": 420
+    },
+    "tools/knowledge-memory/packs/general/ontology.ttl": {
+      "sha256": "bc09d212c36c35c80af718ee824a616dd02391ed023bdf71c2ef13c3f8954b9f",
+      "mode": 420
+    },
+    "tools/knowledge-memory/scripts/graph_runtime.py": {
+      "sha256": "9e7737af2bc1ed319d2ac593b9524b36874312f877a3d4a6b3ed41cd00259ab6",
+      "mode": 420
+    },
+    "tools/knowledge-memory/scripts/knowledge_memory.py": {
+      "sha256": "6aba86174fc8664737fa5193f281533df5ad722f48408b2f2e75e98e7f63d5ff",
+      "mode": 420
+    },
+    "tools/knowledge-memory/scripts/rank_passages.py": {
+      "sha256": "d2cdb54340cf352882e6d677d5f678efd65e8632e3301aa1939bb7606ed0ce6d",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/corpus-header.md": {
+      "sha256": "551bf993c5dea81d6bc51637da85a7397ace83edb3ccee5895549f5b51ca1f45",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/eval.questions.yaml": {
+      "sha256": "d96e599ffe9b0893fd8769fca52aa80d8166d959b4f7ff4d96c509b5f3ea1ac5",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/knowledge AGENTS.md": {
+      "sha256": "8a70394d97595165c064fe4702c14fb5eb1d5264030c1c6fa3abefe9219ffba8",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/review_item.md": {
+      "sha256": "cc37b3a8a14accc683385b3d3751f0c2d8d08939a634b7919f5f20225d4a64c1",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/set.yaml": {
+      "sha256": "750bd6794a27feafff071fd5c8adcf247d2ff9561713c7f22604d5dc9fb34d6a",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/wiki-article.md": {
+      "sha256": "5315252ac0e2ca0577d7455629e75fc57afdf2f2bf0ae146d4875f907dc36912",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/wiki-index.md": {
+      "sha256": "5d16abbca897c1f515ed8035b8515c6833cd7aef7ecc94eefbc816029cecf286",
+      "mode": 420
+    },
+    "tools/knowledge-memory/templates/wiki-log.md": {
+      "sha256": "e5c8cfe7e784e459d2a7a2b1ef6e52601914a75ec0c79e2458694329bce17273",
+      "mode": 420
+    },
+    "tools/lib/archive-core.js": {
+      "sha256": "c1767308229436fff33c3ff49370b3f809152735986a0a2a7699b3c10c00bb55",
+      "mode": 420
+    },
+    "tools/lib/browser-runtime/NOTICE.md": {
+      "sha256": "110e6e007591155718a498d87b91aacb2f8642aa69e41e351fa578733606e32f",
+      "mode": 420
+    },
+    "tools/lib/browser-runtime/browser-runtime.js": {
+      "sha256": "5397bfc627dbcad93dff404496ea122bb6579e89b1358cb203e2c4d689c4e34d",
+      "mode": 420
+    },
+    "tools/lib/browser-runtime/package-lock.json": {
+      "sha256": "e29ad0f72c36ef98d72228e1826e16f8cc11380f7d6f81d596b581093166a4ee",
+      "mode": 420
+    },
+    "tools/lib/browser-runtime/package.json": {
+      "sha256": "365df1df6117fd9484dac95ac7188cc171587b686f51f9401f67d2bcd2e0322f",
+      "mode": 420
+    },
+    "tools/lib/build/COPIES.md": {
+      "sha256": "4d7f7b6700d73d5ded23f277f9789ac04ba650920a4185b06e1fbe590d4dda48",
+      "mode": 420
+    },
+    "tools/lib/build/README.md": {
+      "sha256": "88b21460fb58f9970194df41ba9401a50b5f84ae5f02df064bd6f186adcc0192",
+      "mode": 420
+    },
+    "tools/lib/build/check-carried.mjs": {
+      "sha256": "84d2f26179b67e1c9da3924909f288a4768ad17100732e915462fc1590dbc97f",
+      "mode": 420
+    },
+    "tools/lib/build/compiler-package-lock.json": {
+      "sha256": "67074b30f8ce91eab55191ccbd6471be998f9477ec654779767544193d119e1c",
+      "mode": 420
+    },
+    "tools/lib/build/copy-assets.mjs": {
+      "sha256": "7fbf345732a45186f1f504b4f3713e821c2612887f1c479ac1073b60134e59fb",
+      "mode": 420
+    },
+    "tools/lib/build/locked-package.mjs": {
+      "sha256": "e3f9e59081e42413e5d179e874ce76f0f53c3f9d1f777b61eee811dd9ebfae51",
+      "mode": 420
+    },
+    "tools/lib/build/one-file.mjs": {
+      "sha256": "c2e69c068e4966114630bc197e896b2dc45417b85456617b89404154c656e496",
+      "mode": 420
+    },
+    "tools/lib/consent.js": {
+      "sha256": "03e5ba6fe41e06769a3970114d5d23fc7a660114ecf85c962fe9ad0fa7243a23",
+      "mode": 420
+    },
+    "tools/lib/destination-core.js": {
+      "sha256": "ce154eadb1fde845c6a78d02635aec91f5b17701a6ba864c411e3af60b26a323",
+      "mode": 420
+    },
+    "tools/lib/one-file.js": {
+      "sha256": "748e8da8d3efacd6665a564cbf095b86c9f2ca74a766688292c998d1118ac5d0",
+      "mode": 420
+    },
+    "tools/lib/package.json": {
+      "sha256": "2063dd0a7ac40dbf227a7bd2d0f166f4e7e8fdeaa48072e5cc2a933f83e62faf",
+      "mode": 420
+    },
+    "tools/lib/user-config.js": {
+      "sha256": "c10fbe49552e5f28b7babebbc3948df4221e81805f05bf0316f19c1344be0736",
+      "mode": 420
+    },
+    "tools/narration-takes/TOOL.md": {
+      "sha256": "ab5ce9ccd8936fb9d4118681aa5c26ac3c442870532af9978cfb5be905f391f5",
+      "mode": 420
+    },
+    "tools/narration-takes/package.json": {
+      "sha256": "f4b54a4b0f452f7d678d27ce7a9938d23326f27d9c9e457819cef1d33f114d27",
+      "mode": 420
+    },
+    "tools/narration-takes/scripts/io.js": {
+      "sha256": "11ecddbd6c711a86561459fe8ab12b5910c01da34084585b72673996e3b22b55",
+      "mode": 420
+    },
+    "tools/narration-takes/scripts/model.js": {
+      "sha256": "3122130aaa7d2bcf0a0b55ecad5a0ca96906acd37e12713c143c21f37f52c503",
+      "mode": 420
+    },
+    "tools/narration-takes/scripts/narration-takes.js": {
+      "sha256": "581fad094af0e0d6c75119b608638942f4c49e96466f4152ac77e4c116e50fc3",
+      "mode": 420
+    },
+    "tools/narration-takes/scripts/rational.js": {
+      "sha256": "eed2b13e2a81a81e2c514207e738b5c24763ebe41410201f0df481706ede7333",
+      "mode": 420
+    },
+    "tools/narration-takes/scripts/takes.js": {
+      "sha256": "488f4a8870fd708fdacc1a676b542fde7cabee464e77f442b67c062756924e8b",
+      "mode": 420
+    },
+    "tools/pages-functions/TOOL.md": {
+      "sha256": "fde942d29628c14e84433236445c444829792e20ec827a720f80517c07be635a",
+      "mode": 420
+    },
+    "tools/pages-functions/package-lock.json": {
+      "sha256": "f81141f76fe3a09a1235b59a27b18e175c93c7a1439a1a332135bfc9d906133c",
+      "mode": 420
+    },
+    "tools/pages-functions/package.json": {
+      "sha256": "1b0c4d37b104794d986c56952ea5cea4872ee98056c459ae6a1bef4c492caa2e",
+      "mode": 420
+    },
+    "tools/pages-functions/scripts/pages-functions.js": {
+      "sha256": "abaa1250aefed4379e529b560e35cf5973760b3f74a99163f9837d1ef1300ad6",
+      "mode": 420
+    },
+    "tools/render/DEVELOPING.md": {
+      "sha256": "d626b777ef1c23ed6fb1e5e748c44e6beba0b43ff8d07750e6d758edffd22439",
+      "mode": 420
+    },
+    "tools/render/NOTICE.md": {
+      "sha256": "8b95fc99c41cdd400b3495ba9487496032bab82cf2ee5d9d6660c597b52a3e99",
+      "mode": 420
+    },
+    "tools/render/SETUP.md": {
+      "sha256": "e010d0c1982a365e6502ee452dd2d3b881e3e05c529f789b6ab532fcc681537e",
+      "mode": 420
+    },
+    "tools/render/TOOL.md": {
+      "sha256": "483371e7583f0026655ac068a6170fa19b6fd16b9d6ef2705e4f787d8da844cd",
+      "mode": 420
+    },
+    "tools/render/build/THIRD-PARTY-NOTICES-1.txt": {
+      "sha256": "d0956470dfd187f1f8686b63ff394d5dd835e1a10268a63588321ad2d54cc466",
+      "mode": 420
+    },
+    "tools/render/build/THIRD-PARTY-NOTICES-2.txt": {
+      "sha256": "fb559332a92a633e010661e913f6d3c8ea5756ae16493d3db32e0aa63b75762e",
+      "mode": 420
+    },
+    "tools/render/build/THIRD-PARTY-NOTICES.txt": {
+      "sha256": "77e221d2545ba71e0367f3268f37a5bd4c63efdddf65ebca679de3f2ea541e01",
+      "mode": 420
+    },
+    "tools/render/build/mermaid-10.9.6-LICENSE.txt": {
+      "sha256": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80",
+      "mode": 420
+    },
+    "tools/render/package-lock.json": {
+      "sha256": "52ec162fa4b5f3a84b69f18253fe5369e5376f11f147079202575d39869638a4",
+      "mode": 420
+    },
+    "tools/render/package.json": {
+      "sha256": "934ca62cdc7a9553d39a1170d0ef5f322d3c84ccf869874a63a9f184827b5171",
+      "mode": 420
+    },
+    "tools/render/scripts/browser-core.js": {
+      "sha256": "b065fce651024f6f3b6b52acfcf8f03ed2369255e6e205fa8dc6975ebe6cdfe6",
+      "mode": 420
+    },
+    "tools/render/scripts/drawing-core.js": {
+      "sha256": "c0e41615e90cba1c694b34aca4b0391ba1e8a4e06b28efb0568d05c1b1a888e2",
+      "mode": 420
+    },
+    "tools/render/scripts/failure-core.js": {
+      "sha256": "5b672e85f620cf6197415486fc7f2b84741c884ebc015477a776c5dbb0f20ec8",
+      "mode": 420
+    },
+    "tools/render/scripts/html-core.js": {
+      "sha256": "e988cf4971df0fdd1b6d2148ed679650e920ca8f9975af2b76a7e4d185259a58",
+      "mode": 420
+    },
+    "tools/render/scripts/mermaid-core.js": {
+      "sha256": "30bab9112ffa5b2ebed1ee2210eddd91d149b7fad5ec09da76bdb04f9e48948a",
+      "mode": 420
+    },
+    "tools/render/scripts/pdf-core.js": {
+      "sha256": "caf102dc04dee9aba7257d2def28422aee53f3a1240b0a166f32d35feee6281b",
+      "mode": 420
+    },
+    "tools/render/scripts/render-core.js": {
+      "sha256": "b339e37477ebd9f3460415104f3e57decdc7e52248669ae1ec88f8b7dbb54655",
+      "mode": 420
+    },
+    "tools/render/scripts/render.js": {
+      "sha256": "18a4b389b9ca48d078174919e27c40c34185d9e31348d7faabdb423ded88005e",
+      "mode": 420
+    },
+    "tools/render/scripts/svg-core.js": {
+      "sha256": "a6f87b33139c56d97c896e8748124068ecc10db1a6466f8f0e3ee28272c39a58",
+      "mode": 420
+    },
+    "tools/render/scripts/url-core.js": {
+      "sha256": "79febcdd8bc9ed56264ba238fbc94e8fd7d9ce199d255c7423c446e9283890b7",
+      "mode": 420
+    },
+    "tools/render/vendor/manifest.json": {
+      "sha256": "dabc283331bf4043dbb77f994235389f6875ba49815382e7324d3e1fff83e93a",
+      "mode": 420
+    },
+    "tools/render/vendor/mermaid/LICENSE": {
+      "sha256": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80",
+      "mode": 420
+    },
+    "tools/render/vendor/mermaid/THIRD-PARTY-NOTICES-1.txt": {
+      "sha256": "d0956470dfd187f1f8686b63ff394d5dd835e1a10268a63588321ad2d54cc466",
+      "mode": 420
+    },
+    "tools/render/vendor/mermaid/THIRD-PARTY-NOTICES-2.txt": {
+      "sha256": "fb559332a92a633e010661e913f6d3c8ea5756ae16493d3db32e0aa63b75762e",
+      "mode": 420
+    },
+    "tools/render/vendor/mermaid/THIRD-PARTY-NOTICES.txt": {
+      "sha256": "77e221d2545ba71e0367f3268f37a5bd4c63efdddf65ebca679de3f2ea541e01",
+      "mode": 420
+    },
+    "tools/render/vendor/mermaid/mermaid.min.js": {
+      "sha256": "eda3a0ad572bbe69a318c1be0163e8233dd824f3f12939e5168feba207767151",
+      "mode": 420
+    },
+    "tools/scene-composer/TOOL.md": {
+      "sha256": "3249f798e582dd10959d956029469d1c4dd3bead0828cdf658dcd25f3b309daa",
+      "mode": 420
+    },
+    "tools/scene-composer/package.json": {
+      "sha256": "ee3cce5d156d13c154138f6f11bf75e447f07fc6248027629642f2c91f4c4a5d",
+      "mode": 420
+    },
+    "tools/scene-composer/schemas.md": {
+      "sha256": "4b44c17c28fa74a1f903c283ab8447fd1333904e8a4caab5f3e75fe56458f102",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/compose.js": {
+      "sha256": "ff5cd5f3811f88fe87c5ceec9c7c670b6fbf21e15136337a8032d6cdae19b221",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/page.js": {
+      "sha256": "2763d62bf84627f99d38e656e5510787287bdd6e2162c8cf43d9f764f0ab7926",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/paths.js": {
+      "sha256": "c55e0101e6662fc68fb5c4d98977bb276470b741ad5c1e90e30e51780a36a205",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/rational.js": {
+      "sha256": "1d2a98883a4832333892d12365fa85ba98d97ddd32034807c4a431728dc1f431",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/scene-composer.js": {
+      "sha256": "5696f05997787ad4be8034a8df400275e373d8a3f2c428f931ebfab5b7faa9da",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/spec.js": {
+      "sha256": "5d20a664f5d5cd4b9b4f9b1c21f29eb203269734de110eadb7a64d92ac67f54f",
+      "mode": 420
+    },
+    "tools/scene-composer/scripts/srt.js": {
+      "sha256": "a977358bb357239ee691d9d0490563afdb6f93a5d140ed2e4dfc67a6e1ed2b40",
+      "mode": 420
+    },
+    "tools/scene-render/NOTICE.md": {
+      "sha256": "039d09a13cfe3133c624c662c466f6991eef9f48f36b6d4c4d4cf34bc5eae972",
+      "mode": 420
+    },
+    "tools/scene-render/TOOL.md": {
+      "sha256": "2fd06d82a9b9b611fc45fe46718ff8ed3419d214c7eee585758327075385220a",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot-host.html": {
+      "sha256": "45c05603975e2029c67375bb6677d7ed70078cb807a720668d5d08b37bf8009a",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot-overlap.html": {
+      "sha256": "adf70f5e0070cab5bc87d7f82c1021208dfea878c7741151c8f631e657a69663",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot/record.json": {
+      "sha256": "58cd3258829070a8daadf8451b98a3a6251b041e9e1f89bfee61778685355d77",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot/scene.css": {
+      "sha256": "d840f481b3f38ae7842c1f19fc27d3aeb25d641cfcf4702b756a8649f4747844",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot/scene.html": {
+      "sha256": "789788d3d22c51542dbfcf128ce798937c9aeca9383eb4d383803f62d98665ae",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/copy-slot/scene.js": {
+      "sha256": "dbcf50d342feec6e87044f2c4abffcba5141817a17ab3e01366ec1f2c88a3456",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/extruded/record.json": {
+      "sha256": "f302a1913867ac19a4fc8321b191294ac841b1a36b9ce679c673864ef09dc769",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/extruded/scene.css": {
+      "sha256": "f6005a6b493055b474d13e9077036142ec832a3106d9ef437734dba22614a0e9",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/extruded/scene.html": {
+      "sha256": "9a13a861731933c226a82bb3cb8f5af2a6ec78555f77d4c8756dfe6df2290621",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/extruded/scene.js": {
+      "sha256": "027c2806ee00796d5b79ace39b5ea1670ce99da78e5596fb9ef2defd406e7b3d",
+      "mode": 420
+    },
+    "tools/scene-render/fixtures/host.html": {
+      "sha256": "17864b877756e883e0e209d4699cc09c04a801300d66396411bd8cb593e89812",
+      "mode": 420
+    },
+    "tools/scene-render/package-lock.json": {
+      "sha256": "a81d3fd68ff21657ea4fbb312bb167aede5eb034b501ce2141d64d95aa1d79b7",
+      "mode": 420
+    },
+    "tools/scene-render/package.json": {
+      "sha256": "1d19442dc92b1e2438da7ef579be20cc01d9c5e5e0129ff14e993c1824e3740b",
+      "mode": 420
+    },
+    "tools/scene-render/scripts/browser.mjs": {
+      "sha256": "b1e50f0c3615b294b1cf781d20e6000227af95f2a4eb0987fc27f157cc0c2d2f",
+      "mode": 420
+    },
+    "tools/scene-render/scripts/pixels.mjs": {
+      "sha256": "16ec90f0aa07cf464075e8296a93fef401f586aa4154d17fca1ead04a47454e7",
+      "mode": 420
+    },
+    "tools/scene-render/scripts/scene-render.js": {
+      "sha256": "3649b9009001890cda895ca93f06ec45be0ee75ea233a863e9193af9b09b7a0c",
+      "mode": 420
+    },
+    "tools/scene-render/scripts/validate.mjs": {
+      "sha256": "528a64432d1e73ca1c8346f5bdf7193a357b60ebf07eebf459604d7a7577fdd0",
+      "mode": 420
+    },
+    "tools/screen-capture/NOTICE.md": {
+      "sha256": "53f51dda65df7f9bfdffd316dea3c2ea5d089f93b267e704727523e33a729591",
+      "mode": 420
+    },
+    "tools/screen-capture/SETUP.md": {
+      "sha256": "36fdac3048784aced95c81ced364804891b23e2dcda3a3d428cfb7955e086e04",
+      "mode": 420
+    },
+    "tools/screen-capture/TOOL.md": {
+      "sha256": "d258aa3f4dda26067c58c909396928be15ecec50c4d99c5c7479abef797ba212",
+      "mode": 420
+    },
+    "tools/screen-capture/commands.md": {
+      "sha256": "4c810dc1235cf057015264e6bb7c8bb0efa01aefd05b753c834f441c7459fc09",
+      "mode": 420
+    },
+    "tools/screen-capture/requirements.txt": {
+      "sha256": "e1295e3ece209c1c17a2fb9de133223c2adcefe7f188a24ea723d7eef4e73c01",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/capture.py": {
+      "sha256": "8b72214b8068ea9b26ba01b57adc8f5d1daa92d9e08ed0fba1bd6ccf6ce40f45",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/check.py": {
+      "sha256": "e1e4c8f46043405e4f3ca0bde4c12f33a5b551390a25ebb0860b07f5932cb1d3",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/desktop.py": {
+      "sha256": "150507428e47c1b07e233a8737abd8d178939e9611a4fc3f8a5787856866b5c7",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/geometry.py": {
+      "sha256": "32726178b031908c2a3ad196e0ac41b26a463828ebdf09ffef8e655ad9e6581b",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/install.py": {
+      "sha256": "35f2267dc3a2b3a73675a7ba5ec1056d996b1700b3336fb1508a9baeb8993cc1",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/media.py": {
+      "sha256": "469abe0b16456fefc42fcad79e625bcff1e61d659835dda3c8550eb9a10646ae",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/native.py": {
+      "sha256": "1033607d4255e87f256c9cd1a35df4be8f61f34924863f00ca1ac6507170f622",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/ocr.py": {
+      "sha256": "b36c8b3c10b6b69f875ace689d28f2fe2676751c597711dd79a7aed74b8b44a7",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/paths.py": {
+      "sha256": "5bef9b642da13c00ae0b8118ad9856cea492229efa6594ed927adf5c27125a4d",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/pipeline.py": {
+      "sha256": "5a7db4fedb0737f0b418ff778f7534d07b31e3fce5013902a0df6025ddc836c9",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/replacement.py": {
+      "sha256": "c609a28b0877bfdbfeea566f6695ee31ff5b4deede11902677674db1e1c1786c",
+      "mode": 420
+    },
+    "tools/screen-capture/scripts/terms.py": {
+      "sha256": "05cd8664c66a8ab06fe9b41b29e06939b0d3df5437d7027976b69f07ed6bf634",
+      "mode": 420
+    },
+    "tools/seo-data/NOTICE.md": {
+      "sha256": "f8e1fb202f4837255308cf399e334a032582398c1c492d7f3d6991069b89b060",
+      "mode": 420
+    },
+    "tools/seo-data/TOOL.md": {
+      "sha256": "5b315bf233dc917d37e8504f8036225f083359f6640b255db95ed384e010023c",
+      "mode": 420
+    },
+    "tools/seo-data/package.json": {
+      "sha256": "b2a7a5c183e3bcb03c66b3ecf2c964197cf938518b40b37f05745e0ff9217d94",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/answer-size.js": {
+      "sha256": "a279c7d485631698744d8acb533ea634d9f19391de14c276cd840e34bfb9e44e",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/audit-cli.js": {
+      "sha256": "a3391d3b4359f3e716a45bc00dcba3e27ab82ba427552088f70d0718297182f3",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/audit-core.js": {
+      "sha256": "67c47d3c76aff20bc12c5adeb0c200a70e02f88997de41594092af3b44deb3fa",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/json-limits.js": {
+      "sha256": "75200b99b1461584b3a04babc89a918abf01933f524ddb66df8559c46ca88170",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/keywords-core.js": {
+      "sha256": "b637cdce92318971302b2e40a4cef47879f0bbef29e60f5611b46b5145361297",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/keywords-report-core.js": {
+      "sha256": "9e6344dad0ab3e1ea5ca08376cd0a079a76c870b9a89cf14238416d7c80ca05f",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/seo-core.js": {
+      "sha256": "54fe6c17e61ac13d52812e56b4b265813ac1df6807f03714a8bb75789ff42760",
+      "mode": 420
+    },
+    "tools/seo-data/scripts/seo-data.js": {
+      "sha256": "c017cc45aa7911de0ee1bb48274fa83eab0613951c43356c1e0c283323ec5a94",
+      "mode": 420
+    },
+    "tools/seo-page-analyzer/TOOL.md": {
+      "sha256": "a1c5d7d56db5204506fbb5501cee2db4b6ef47320f75be5b15281941cf28d2e3",
+      "mode": 420
+    },
+    "tools/seo-page-analyzer/package-lock.json": {
+      "sha256": "1408958f340d4e8a9af7fd7bb2fa855baeed0525153fbb73135e7d14d386d6d4",
+      "mode": 420
+    },
+    "tools/seo-page-analyzer/package.json": {
+      "sha256": "3a111bafcc0b55ad2d83150ae71621dd4cf9e3906c2d480c8f5c890f770e54bf",
+      "mode": 420
+    },
+    "tools/seo-page-analyzer/scripts/analyze-core.js": {
+      "sha256": "e37640f6bab87e0a0e77581ed64c668f5f46d19ac30fa73b6128bb2783757891",
+      "mode": 420
+    },
+    "tools/seo-page-analyzer/scripts/analyze.js": {
+      "sha256": "670f0dceb7f29b5b357fa5edbb4950e8a3dd9124217b548d827f0bae9ba84182",
+      "mode": 420
+    },
+    "tools/site-crawl/TOOL.md": {
+      "sha256": "309daafc56ff43e87cc0b5394f4ce847187e96c6e710856a1358a23a991d7ced",
+      "mode": 420
+    },
+    "tools/site-crawl/package.json": {
+      "sha256": "4601f3b360e45dedea6bd878a116015f4bcb8a943950031171d61fd00b70b88c",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/crawl-core.js": {
+      "sha256": "d9b3582c89ccc41280276264c80cfe8aea5bb881457f7ba7b1e3401cf1fd30e4",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/lib/hosted.js": {
+      "sha256": "78ba22d0832eb7fd332de28da98e6de979bdcc30b02bbdd8538d6ef80c0b8e93",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/lib/html.js": {
+      "sha256": "aab8f6668acdcee80de3dde4e5fb9e46faefa5cb814225f0b6ea51bb8ca2f6bd",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/lib/robots.js": {
+      "sha256": "cbe1730b65ddfc1a1acbc144189d8522185686a5f735db0b20d292651cd9a15d",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/site-crawl-core.js": {
+      "sha256": "6414330f28fff99ee5f268c3714cce48952aa69aabc98dcbeba0b424fffdbae2",
+      "mode": 420
+    },
+    "tools/site-crawl/scripts/site-crawl.js": {
+      "sha256": "f84440c3ddae8f1e01e0ac5bfecce652e49193719deb5ccacb40692e356a1595",
+      "mode": 420
+    },
+    "tools/sitemap/NOTICE.md": {
+      "sha256": "b6495fde56c575b31c0f4dac12cb6dd9f2849f1434dfe2a0dddfc5a6a3c63ff1",
+      "mode": 420
+    },
+    "tools/sitemap/TOOL.md": {
+      "sha256": "2337e6ff3488c9ddaeb7df8323926e1631de168da7a5ce7413f7a171f38530e0",
+      "mode": 420
+    },
+    "tools/sitemap/package-lock.json": {
+      "sha256": "4bef7010888cbe9c316568e65fa62c964c25fdb11cdf69e5b2e773c09e10cda7",
+      "mode": 420
+    },
+    "tools/sitemap/package.json": {
+      "sha256": "d3bf04f9eff3925b62b61d241101ae4b998bce481160c56c36dc9b2f9eadac2f",
+      "mode": 420
+    },
+    "tools/sitemap/scripts/diff-core.js": {
+      "sha256": "bff02a1a128a1d193aff3ef193fdc382f18f15f9f7f60b52076ae013f875a251",
+      "mode": 420
+    },
+    "tools/sitemap/scripts/fetch-core.js": {
+      "sha256": "6cd4177a16659879446339ea43e7a5b9465ee4e7fc8a761b4a38e8ec7583f40d",
+      "mode": 420
+    },
+    "tools/sitemap/scripts/lib/destination.js": {
+      "sha256": "fd9f45328c8cc737fad59ed94b16e5fdce6f9890229596450eda0e3ecb111fb7",
+      "mode": 420
+    },
+    "tools/sitemap/scripts/sitemap.js": {
+      "sha256": "75b49b476f4767b36494049e3a312c85a1e91de275a4457d670c96d8e53b7bf3",
+      "mode": 420
+    },
+    "tools/sitemap/scripts/snapshot-core.js": {
+      "sha256": "abd657462ae48eacda1217afd8bafe5280d40febd7df3e787292876763b5e238",
+      "mode": 420
+    },
+    "tools/speech-preparation/TOOL.md": {
+      "sha256": "f57339894a48aad4bf27875be0566369aebf348c11ad20ea16a33e85c7d3e7ee",
+      "mode": 420
+    },
+    "tools/speech-preparation/package.json": {
+      "sha256": "802535ce327a2d7a09a7b254f099a2d6a113bdb7e83a1a4012ff77bbf846082a",
+      "mode": 420
+    },
+    "tools/speech-preparation/scripts/speech.js": {
+      "sha256": "408a54f90f996864b300ba26ebf0cc382f19b19b1a577872af7c05c3f5803ecd",
+      "mode": 420
+    },
+    "tools/speech-preparation/scripts/test.js": {
+      "sha256": "953960eeb05169a9b28924db2596f72e2ca2be6c5744ea57f1d4b0ac50494381",
+      "mode": 420
+    },
+    "tools/speech-preparation/scripts/upload.js": {
+      "sha256": "e43f3868eca2ed9263f949a4914c6a0359250ef18ab65d7553cd58c70bfd2168",
+      "mode": 420
+    },
+    "tools/subagent-runner/TOOL.md": {
+      "sha256": "17941c6d1ec2f4facc958055bcc8a992471391ae9163edffca30f0cbb505c3c4",
+      "mode": 420
+    },
+    "tools/subagent-runner/roles/adversarial_reviewer.md": {
+      "sha256": "9cb106fa55dac55f247aed2c1ec959a628c3d15b9fa4d55834285a8ef7e79a1e",
+      "mode": 420
+    },
+    "tools/subagent-runner/roles/builder.md": {
+      "sha256": "55a6d6f653aaa3e72258a163e8e6763e9c0b240411a819fd589d2a57dc734528",
+      "mode": 420
+    },
+    "tools/subagent-runner/roles/reviewer.md": {
+      "sha256": "6d95bc675f1708f815ee844cbc0cb6b908d6eebb1a817f81bb2b95df70bbe6d5",
+      "mode": 420
+    },
+    "tools/subagent-runner/scripts/engine.py": {
+      "sha256": "1f279d2dfe03bb9c908db6ffeef9f95e7d18ea0b0ac2a7bd719336c711bf612c",
+      "mode": 420
+    },
+    "tools/subagent-runner/scripts/subagent_runner.py": {
+      "sha256": "f2e95c0edaec527674164f12104c1e75df4eb73ee363ceec7180ad4b1c3f4c8f",
+      "mode": 420
+    },
+    "tools/tag-audit/NOTICE.md": {
+      "sha256": "afd3bf9311d726f4add911b8898cabb181311b1eef1b6a871919c4c0016cdebc",
+      "mode": 420
+    },
+    "tools/tag-audit/TOOL.md": {
+      "sha256": "44f45c63204dda3f841de15b1240bc442d60e4c8099073bf610a155a21ad7697",
+      "mode": 420
+    },
+    "tools/tag-audit/package-lock.json": {
+      "sha256": "f26d937c66430288ea907c686b89dbf2e122ad8d8ba076f10bdd467e23ea6bfd",
+      "mode": 420
+    },
+    "tools/tag-audit/package.json": {
+      "sha256": "1b2e00b1690b7758c14d64495dff093e8728763c73f2a592a9e07b5ffc1116b5",
+      "mode": 420
+    },
+    "tools/tag-audit/scripts/audit-core.js": {
+      "sha256": "2cbd311e9cf1771b0bfd51275a065212a0c378573aedd495ace9bac064320e1a",
+      "mode": 420
+    },
+    "tools/tag-audit/scripts/lib/destination.js": {
+      "sha256": "fd9f45328c8cc737fad59ed94b16e5fdce6f9890229596450eda0e3ecb111fb7",
+      "mode": 420
+    },
+    "tools/tag-audit/scripts/tag-audit.js": {
+      "sha256": "e5742e2545020672b8bef89adafc7ccb2448fc3f27a127d55b9de741b6828d9a",
+      "mode": 420
+    },
+    "tools/tax-engine/NOTICE.md": {
+      "sha256": "efb24a25e7eb1536ac9d273ce6835bb195b0065315ef11e9f11836db75f9f9de",
+      "mode": 420
+    },
+    "tools/tax-engine/TOOL.md": {
+      "sha256": "131f07dfcd36bf26a38f056e6412f85b4c19d890e3ecc6d42545db967f92751c",
+      "mode": 420
+    },
+    "tools/tax-engine/package-lock.json": {
+      "sha256": "17f5d7c98cb73bfbea69cb2ab33aa404abc3747364cce8d1823711aaa4db7ced",
+      "mode": 420
+    },
+    "tools/tax-engine/package.json": {
+      "sha256": "ff5a576f358c2d5ae085ffaf1e286bc473d306976d16a26059464c689f5824f5",
+      "mode": 420
+    },
+    "tools/tax-engine/pin.json": {
+      "sha256": "f4e58dd9d15e8bbb894c2852d3006824d1e961a1ed8642da2eaa2472d69d2c46",
+      "mode": 420
+    },
+    "tools/tax-engine/scripts/consent.js": {
+      "sha256": "3567034cf6e7963030384fec04e20c99574e2d1a1da693c7b5ea346e2c7e9822",
+      "mode": 420
+    },
+    "tools/tax-engine/scripts/tax-engine-core.js": {
+      "sha256": "3f971089e5a40862d46f48dbf5c7f18c4189c1bb6ee8de71f98df93e35d764b7",
+      "mode": 420
+    },
+    "tools/tax-engine/scripts/tax-engine.js": {
+      "sha256": "58735d220d86999009c3967430117097f5110b317facc439f96c9cded3053217",
+      "mode": 420
+    },
+    "tools/timeline/NOTICE.md": {
+      "sha256": "de8c64e96fbb98a0b50ddea23e3df4af18382eedf6fcc311539e1c0a45a12b00",
+      "mode": 420
+    },
+    "tools/timeline/SETUP.md": {
+      "sha256": "799c9cdf04ed48972788f15f415f2a47d8b9a030f520fb2373e97d06cb287f28",
+      "mode": 420
+    },
+    "tools/timeline/TOOL.md": {
+      "sha256": "9d4eeb7b4c7ee41fc9f4e547212092d60e8b6119a0eb09aca22fe85d3383e679",
+      "mode": 420
+    },
+    "tools/timeline/requirements.txt": {
+      "sha256": "0fa857619631b2e448f67196e67d5ed5e3b81d89456cf8e5b7db09a113320e6b",
+      "mode": 420
+    },
+    "tools/timeline/scripts/encoding.py": {
+      "sha256": "61705d55556e8919bb3e1a6c56ff2947f276d8f2b9ad676c9b32ea39fa2bff0c",
+      "mode": 420
+    },
+    "tools/timeline/scripts/engine.py": {
+      "sha256": "d9037ac8cc45e517212866f97174435ec74c0666e309bc2454b7903c459ad2b7",
+      "mode": 420
+    },
+    "tools/timeline/scripts/install.py": {
+      "sha256": "edd42f2129e05ceca70dc65e3ded18b80a224890754d7485ec75156aa184dc10",
+      "mode": 420
+    },
+    "tools/timeline/scripts/kino_bridge.py": {
+      "sha256": "0cb2303d06c29f53a596308a33974987e62a7bb181260020c85cd7c02deeb514",
+      "mode": 420
+    },
+    "tools/timeline/scripts/paths.py": {
+      "sha256": "b706bd79a1ea995d7ca9d06af55355b61efa860e0666747f6e4b2c6dc1032034",
+      "mode": 420
+    },
+    "tools/timeline/scripts/plan.py": {
+      "sha256": "8170fd08f4b20c2c4bb1f345bbad1506f33e83acc4972230adcf3806b0943071",
+      "mode": 420
+    },
+    "tools/timeline/scripts/processes.py": {
+      "sha256": "35bdd440ee4faa83914178724c3e04080fe92cff8a5957f9f4e505420a2b2bac",
+      "mode": 420
+    },
+    "tools/timeline/scripts/timeline.py": {
+      "sha256": "eb73307f0cc6d829120d7e9319e7e4a3d06d72eb1b94f42f0b080c9ccf08582a",
+      "mode": 420
+    },
+    "tools/transcribe-audio/NOTICE.md": {
+      "sha256": "1759c59671bdba47f42c9767a7d6ae366f5483ff1841f8de9d09618d2428a119",
+      "mode": 420
+    },
+    "tools/transcribe-audio/SETUP.md": {
+      "sha256": "d69f31d34e3a683c6911717961819917fb87351fda915008b02cf5a948b80311",
+      "mode": 420
+    },
+    "tools/transcribe-audio/TOOL.md": {
+      "sha256": "63d8fdeceb1358ebf9f5cecad84f8b70f13aacf6b7a68cdbce801169e0866cd3",
+      "mode": 420
+    },
+    "tools/transcribe-audio/requirements-align.txt": {
+      "sha256": "66c26ebadcbe4a270e5daed66d8ac518d655252137f8913296ba6b9b318ef3a7",
+      "mode": 420
+    },
+    "tools/transcribe-audio/requirements.txt": {
+      "sha256": "dcb408c0077f69e118a289b67bf1e2ed464cab5a242567cf0ae3034ad5c1a72b",
+      "mode": 420
+    },
+    "tools/transcribe-audio/scripts/align.py": {
+      "sha256": "2fd9c93fe1455d935749349167c9b1b32702ec1c68957a751f40666674ada4a5",
+      "mode": 420
+    },
+    "tools/transcribe-audio/scripts/transcribe.py": {
+      "sha256": "b07d0820229f7c93989cea09e12df3c6e0b3bd3cc6b4c11d508671eb49464b57",
+      "mode": 420
+    },
+    "tools/video-edit/NOTICE.md": {
+      "sha256": "a025e14983b548463ba2d447ed0ca91a4bb11fda79872ce4581f812c632f282a",
+      "mode": 420
+    },
+    "tools/video-edit/SETUP.md": {
+      "sha256": "c14e5e1b4be1864e0668a8493b682a32a7d77ff8255b2e7745d0d7ef6f914470",
+      "mode": 420
+    },
+    "tools/video-edit/TOOL.md": {
+      "sha256": "73f6bbe44413afe00a06a23cc34ab08bf256a9f4f486aa1b9258d094f685ad4f",
+      "mode": 420
+    },
+    "tools/video-edit/package-lock.json": {
+      "sha256": "1277138e520c0c0eb84aa3a3ed418f2673309679186678886b1a437b9c47f4d3",
+      "mode": 420
+    },
+    "tools/video-edit/package.json": {
+      "sha256": "db95359564f79c31794260c1b3fca04ea7dbdc9ffaa3186a75c009502a912c6d",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/alpha-blend.js": {
+      "sha256": "b4cbed6e4360482404277668ea2bfb3a224490f6575a669f1ff9f3ba4efdbb48",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/alpha-verify.js": {
+      "sha256": "27a7bbb586e45d4f9cfd7d4b5aab071deb4d0340ecc4f0beef8d5135ee71dcb5",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/composite-alpha.js": {
+      "sha256": "803032d55a8e9b57fe696a7a374103e6bee994e65082ff9d85bde3c22583fa7b",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/composite.js": {
+      "sha256": "d7b64b31afcab318612606383495c8226a0291bd60301aa3a9c11ec5d336aa07",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/conform-clock.js": {
+      "sha256": "659afd18f75249102803935681e7957d2fee34829abe50999a3fc09aea38b692",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/conform.js": {
+      "sha256": "f51339a116b7c11a3c69a9fbe752d7582dad0ffee9bf8b8ca6051ae69bc006f2",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/edit.js": {
+      "sha256": "89c6c0eee9361a39d1d1dba5ae3fba1698dd97193dc61176db3b26a5ded67e98",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/evidence-media.js": {
+      "sha256": "6cdbe5aac76da882eade9fa8a77a5b78774277e2a509491f2ac65358823955f2",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/exact-frames.js": {
+      "sha256": "b0f21a265e16df86403ddb52b2c6d28b17309520161c1be3e84e125ae3fa045e",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/finish.js": {
+      "sha256": "526214851d1fe3b960081cc87fe6a2ffdbd963fddfad750d109a8b479b288c5d",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/loudness.js": {
+      "sha256": "89d6f0f90618f62e5c671c7d8e9dda1665b6cfdad21eb30b91e940cb009cb293",
+      "mode": 420
+    },
+    "tools/video-edit/scripts/mux.js": {
+      "sha256": "db4f8885cf7c6cf6a1aae0e020ea3e7cb3b3fa48024a008872edef7a8c62b251",
+      "mode": 420
+    },
+    "tools/video-render/NOTICE.md": {
+      "sha256": "86ee1990fae05d4e391a17e5ecb2dd17694362ff0527871fb2fd25f254d6b9bf",
+      "mode": 420
+    },
+    "tools/video-render/SETUP.md": {
+      "sha256": "236f3bb8a9e97dce6d2a689555529656611d493c62a2c825d0fc532b9d8a64c1",
+      "mode": 420
+    },
+    "tools/video-render/TOOL.md": {
+      "sha256": "5835c5cfe14c6e143f4f6e5ed5a95c819fbaac2095bdb8a917bb1cd3d2ccd08d",
+      "mode": 420
+    },
+    "tools/video-render/package-lock.json": {
+      "sha256": "b5693c3c763d98072913dfc05cdef3ba0571b8cbe7240d3193230de96216e928",
+      "mode": 420
+    },
+    "tools/video-render/package.json": {
+      "sha256": "4fd66cb664235a76a7ac31a3749a4cb524a443e767a9eecd14beb9d28a1a51dc",
+      "mode": 420
+    },
+    "tools/video-render/scripts/cache.mjs": {
+      "sha256": "5c1ee30b2bfc2036ac4e049137ca589a89bab7a4c58bcdf0b57c277f42813f64",
+      "mode": 420
+    },
+    "tools/video-render/scripts/dependencies.mjs": {
+      "sha256": "4b6b5156c315001e410dfdebd5a868598f60fb38f499d49a712fcdf8486762b7",
+      "mode": 420
+    },
+    "tools/video-render/scripts/frames.mjs": {
+      "sha256": "657a79cfc167a5b14d5f8f30e0673b4bae084946085a8fffbdc224f19bd4d972",
+      "mode": 420
+    },
+    "tools/video-render/scripts/network-guard.mjs": {
+      "sha256": "efdd47b9ded386ed6e768aff8d4a6a8ea34395f016212d2e013b7285417d2e1d",
+      "mode": 420
+    },
+    "tools/video-render/scripts/project.mjs": {
+      "sha256": "82c4cb614f71687eb7dbf1923699b0322c823b2eb7221b7656128cf957b77239",
+      "mode": 420
+    },
+    "tools/video-render/scripts/render.mjs": {
+      "sha256": "ccd2c6ea0fd37b4f18a684abb9590b94fcfbbd745f32c553e068bc85fa552e53",
+      "mode": 420
+    },
+    "tools/video-render/scripts/sequence.mjs": {
+      "sha256": "55e2d749fd6cd09262aacd0df5d78bef2c152633451b93c37a25f65bf50f0178",
+      "mode": 420
+    },
+    "tools/video-render/scripts/video-render.js": {
+      "sha256": "babc8d40a0a82f5908ca92ab890408ec950a6e4cf8787be532ccbd5c3e4de6bf",
+      "mode": 420
+    },
+    "tools/word-document/TOOL.md": {
+      "sha256": "006dbb7959b734a5067f8f7b7e52bfbb8028c4a4d474d9a1bf4506c7e95ed89f",
+      "mode": 420
+    },
+    "tools/word-document/package-lock.json": {
+      "sha256": "d67ac7439775cbf550b974fa78b9353d3bf81ad954805ea5cfd7dff9ae51d439",
+      "mode": 420
+    },
+    "tools/word-document/package.json": {
+      "sha256": "d94dad797447ccf49b1b9e322b36ae5fc00062cf7f050d237fec446f561f930c",
+      "mode": 420
+    },
+    "tools/word-document/scripts/word-document-core.js": {
+      "sha256": "0557e1655bb0d3bbb40314e16e79a4462f49c7872e35d2c8d141e623eeef8ce4",
+      "mode": 420
+    },
+    "tools/word-document/scripts/word-document.js": {
+      "sha256": "853747ed54b837c98b8a944c5b2aa1aacf98c585c544194690f3eff83099f784",
+      "mode": 420
+    }
+  }
+}

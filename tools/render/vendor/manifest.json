@@ -1,0 +1,38 @@
+{
+  "package": "mermaid",
+  "version": "10.9.6",
+  "license": "MIT",
+  "resolved": "https://registry.npmjs.org/mermaid/-/mermaid-10.9.6.tgz",
+  "integrity": "sha512-XRjjRaI4aPCAMpVaOhxIwLYdx3U4Cb6mN0M268ggFAfFRqsvyFW8zxWbEZazN/mPkqsVWThb0oa1UawWK+XMNg==",
+  "sourceLockSha256": "52ec162fa4b5f3a84b69f18253fe5369e5376f11f147079202575d39869638a4",
+  "builderSha256": "7fbf345732a45186f1f504b4f3713e821c2612887f1c479ac1073b60134e59fb",
+  "bytes": 3477563,
+  "files": [
+    {
+      "path": "mermaid/LICENSE",
+      "bytes": 1089,
+      "sha256": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80",
+      "source": "https://raw.githubusercontent.com/mermaid-js/mermaid/v10.9.6/LICENSE"
+    },
+    {
+      "path": "mermaid/mermaid.min.js",
+      "bytes": 3337508,
+      "sha256": "eda3a0ad572bbe69a318c1be0163e8233dd824f3f12939e5168feba207767151"
+    },
+    {
+      "path": "mermaid/THIRD-PARTY-NOTICES-1.txt",
+      "bytes": 69888,
+      "sha256": "d0956470dfd187f1f8686b63ff394d5dd835e1a10268a63588321ad2d54cc466"
+    },
+    {
+      "path": "mermaid/THIRD-PARTY-NOTICES-2.txt",
+      "bytes": 68279,
+      "sha256": "fb559332a92a633e010661e913f6d3c8ea5756ae16493d3db32e0aa63b75762e"
+    },
+    {
+      "path": "mermaid/THIRD-PARTY-NOTICES.txt",
+      "bytes": 799,
+      "sha256": "77e221d2545ba71e0367f3268f37a5bd4c63efdddf65ebca679de3f2ea541e01"
+    }
+  ]
+}

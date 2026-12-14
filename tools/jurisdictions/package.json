@@ -1,0 +1,8 @@
+{
+  "name": "wiser-jurisdictions",
+  "private": true,
+  "description": "Its scripts are CommonJS. Each helper tool declares its own module type, and Node reads it from the nearest package.json.",
+  "type": "commonjs",
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "engines": { "node": ">=18" }
+}

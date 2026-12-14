@@ -1,0 +1,71 @@
+# Databased retrieval checks over returned items, per memory-expert/references/schemas.md section 3.
+# Fill per memory-expert/references/backends.md Databased eval: questions are
+# what the set must answer, located in corpus, not the node name. Count expected
+# values against Canonical ideas. These empty rows are the scoring floor, not the pack.
+# expected is a case-insensitive item string or "path:corpus/<file>".
+# must_not_match is a string that must not appear in returned items.
+# healthcheck --eval is databased-only; it cannot grade composed answers or filter as-of.
+# Wiki eval is a human read of cited pages. Do not send it to healthcheck --eval.
+# Floor: 5 single-hop, 5 two-hop, 2 as-of where dated facts exist, and 2 isolation
+# questions once another dataset exists. As-of rows require a human dated-item read
+# and are reported as an unresolved filtering gap by the tool. Do not drop them.
+
+questions:
+  - id: sh-1
+    type: single-hop
+    question: ""
+    expected: ""
+  - id: sh-2
+    type: single-hop
+    question: ""
+    expected: ""
+  - id: sh-3
+    type: single-hop
+    question: ""
+    expected: ""
+  - id: sh-4
+    type: single-hop
+    question: ""
+    expected: ""
+  - id: sh-5
+    type: single-hop
+    question: ""
+    expected: ""
+  - id: th-1
+    type: two-hop
+    question: ""
+    expected: ""
+  - id: th-2
+    type: two-hop
+    question: ""
+    expected: ""
+  - id: th-3
+    type: two-hop
+    question: ""
+    expected: ""
+  - id: th-4
+    type: two-hop
+    question: ""
+    expected: ""
+  - id: th-5
+    type: two-hop
+    question: ""
+    expected: ""
+  - id: ao-1
+    type: as-of
+    question: ""
+    as_of: "YYYY-MM-DD"
+    expected: ""
+  - id: ao-2
+    type: as-of
+    question: ""
+    as_of: "YYYY-MM-DD"
+    expected: ""
+  - id: iso-1
+    type: isolation
+    question: ""
+    must_not_match: ""
+  - id: iso-2
+    type: isolation
+    question: ""
+    must_not_match: ""

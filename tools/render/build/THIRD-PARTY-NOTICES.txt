@@ -1,0 +1,16 @@
+Third-party notices: Mermaid 10.9.6 browser distribution
+
+Mermaid's original MIT copyright and permission notice is carried verbatim in
+LICENSE, from the upstream v10.9.6 source. Its repository input, source address
+and SHA-256 are documented in tools/lib/build/COPIES.md and vendor/manifest.json.
+
+The following licence files are copied verbatim from the locally installed
+lockfile packages as supplementary build-input notices. See
+tools/lib/build/COPIES.md for the scope of the prebuilt browser copy.
+Playwright is separate; see tools/lib/browser-runtime/NOTICE.md.
+
+
+The licence files follow in two parts, so each can be read whole:
+
+THIRD-PARTY-NOTICES-1.txt: from @braintree/sanitize-url/LICENSE to dompurify/LICENSE
+THIRD-PARTY-NOTICES-2.txt: from dompurify/LICENSE-MPL to web-worker/LICENSE

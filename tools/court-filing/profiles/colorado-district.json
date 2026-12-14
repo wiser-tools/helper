@@ -1,0 +1,361 @@
+{
+  "jurisdiction_id": "colorado-district",
+  "display_name": "Colorado District Court",
+  "renderer_profile": "colorado-two-column-boxed",
+  "court_match": [
+    "District Court, [^\\s,](?:[^,]*[^\\s,])? County, Colorado",
+    "District Court, City and County of [^\\s,](?:[^,]*[^\\s,])?, Colorado"
+  ],
+  "layout": {
+    "page_size": "Letter",
+    "margins_inches": {
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    },
+    "body_font": "Times New Roman",
+    "body_font_size_pt": 12,
+    "body_line_height": 2,
+    "footer": {
+      "format": "Page {page} of {pages}",
+      "font": "Times New Roman",
+      "size_pt": 10,
+      "position": "center"
+    },
+    "caption_style": "Two-column boxed table; left column court and parties; right column COURT USE ONLY box, case number, division",
+    "pdf_font_names": [
+      "TimesNewRomanPSMT",
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPS-BoldItalicMT"
+    ]
+  },
+  "caption_defaults": {
+    "court": "District Court, [County] County, Colorado",
+    "court_address": "[Court Address]",
+    "parties": [
+      {
+        "role": "Plaintiff",
+        "name": "[Plaintiff Name]"
+      },
+      {
+        "role": "Defendant",
+        "name": "[Defendant Name]"
+      }
+    ],
+    "case_number": "[Case Number]",
+    "division": "[Division]",
+    "title": "Plaintiff's Motion for [Relief]",
+    "signer": {
+      "name": "[Your Name]",
+      "role": "Pro Se [Plaintiff/Defendant]",
+      "lines": [
+        "[Street Address]",
+        "[City, State ZIP]",
+        "[Phone]",
+        "[Email]"
+      ]
+    },
+    "service": {
+      "method": "email",
+      "served_by": "[Your Name]",
+      "recipients": [
+        {
+          "name": "[Opposing Counsel Name]",
+          "emails": [
+            "counsel@example.invalid"
+          ]
+        }
+      ],
+      "firm": "[Law Firm Name]",
+      "firm_lines": [
+        "[Firm Street Address]",
+        "[City, State ZIP]"
+      ],
+      "firm_note": "Attorneys for [Party Name]"
+    },
+    "document_type": "motion",
+    "counsel_label": "[Counsel Label]:"
+  },
+  "validation": {
+    "limits": {
+      "general-motion-pages": {
+        "unit": "pages",
+        "maximum": 15,
+        "citation": "C.R.C.P. 121 section 1-15(1)(a)",
+        "verification": "working-default"
+      },
+      "rule-12-or-56-motion-pages": {
+        "unit": "pages",
+        "maximum": 25,
+        "citation": "C.R.C.P. 121 section 1-15(1)(a)",
+        "verification": "working-default"
+      },
+      "general-reply-pages": {
+        "unit": "pages",
+        "maximum": 10,
+        "citation": "C.R.C.P. 121 section 1-15(1)(a)",
+        "verification": "working-default"
+      },
+      "rule-12-or-56-reply-pages": {
+        "unit": "pages",
+        "maximum": 15,
+        "citation": "C.R.C.P. 121 section 1-15(1)(a)",
+        "verification": "working-default"
+      }
+    },
+    "exclusions": [
+      "case caption",
+      "signature block",
+      "certificate of service",
+      "attachments"
+    ],
+    "notes": [
+      "These are page limits. Unless the court orders otherwise, general motions and responses use the general motion page limit and general replies use the general reply page limit. The separate page limits apply to motions, responses and replies under C.R.C.P. 12(b)(1), 12(b)(2), or 56.",
+      "The rule excludes the case caption, signature block, certificate of service and attachments. Confirm the applicable page limit against the current rule and any court order before filing."
+    ]
+  },
+  "rules": [
+    {
+      "citation": "C.R.C.P. 10",
+      "verification": "working-default",
+      "notes": "Use a two-column boxed caption with court and parties on the left and COURT USE ONLY, case number, and division on the right. Supply the address of the court on the docket."
+    },
+    {
+      "citation": "C.R.C.P. 10(d)",
+      "verification": "working-default",
+      "notes": "The working layout calls for at least 1-inch margins, 12-point type, and double spacing, with exceptions such as footnotes and block quotes. This profile sets Letter paper, one-inch margins, and Times New Roman 12-point double-spaced prose. Verify whether the spacing rule applies to tables, lists and headings. Inspect the reported density of those elements in preview."
+    },
+    {
+      "citation": "C.R.C.P. 121 section 1-15(1)(a)",
+      "verification": "working-default",
+      "notes": "Working page limits and exclusions are in validation. Confirm the current rule and any applicable court order before filing."
+    },
+    {
+      "citation": null,
+      "verification": "working-default",
+      "notes": "The renderer leaves the signature date and the certificate day and month blank for manual completion immediately before filing via Colorado CCEF. The certificate preprints the caption year if supplied or the current calendar year."
+    }
+  ],
+  "filing_packets": {
+    "new_case_complaint": {
+      "description": "Court Filing packet for composing an initial complaint.",
+      "required_at_filing": [
+        {
+          "item": "Complaint",
+          "method": "Court Filing",
+          "notes": "Court Filing composes the complaint from the body Markdown and caption data.",
+          "citation": null,
+          "verification": "working-default"
+        }
+      ],
+      "post_filing_steps": [],
+      "notes": []
+    },
+    "motion_response_with_declaration": {
+      "description": "Motion-response packet containing a separately captioned declaration.",
+      "required_at_filing": [
+        {
+          "item": "Response and packet certificate",
+          "method": "Court Filing",
+          "notes": "Verify in the governing materials that the response's certificate covers the declaration.",
+          "citation": null,
+          "verification": "verify"
+        }
+      ],
+      "post_filing_steps": [],
+      "notes": [
+        "Keep the declaration with the verified enclosing packet."
+      ]
+    }
+  },
+  "document_types": {
+    "rule-12-or-56-motion": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "rule-12-or-56-motion-pages"
+      ]
+    },
+    "motion": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?!(?:motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*)$)motion\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "general-motion-pages"
+      ]
+    },
+    "discovery-response": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?:answers?(?: +and +(?:objections|responses?))?|responses?(?: +and +(?:objections|answers?))?|objections(?: +and +(?:answers?|responses?))?) +to +(?:the +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +(?:set +of +)?)?(?:interrogatories|requests? +for +(?:production|admissions?))\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "rule-12-or-56-response": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?:response|opposition)(?: +brief)? +(?:to|in +opposition +to) +(?:(?:the|its|his|her|their) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "rule-12-or-56-motion-pages"
+      ]
+    },
+    "response": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?!(?:(?:response|opposition)(?: +brief)? +(?:to|in +opposition +to) +(?:(?:the|its|his|her|their) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*|(?:answers?(?: +and +(?:objections|responses?))?|responses?(?: +and +(?:objections|answers?))?|objections(?: +and +(?:answers?|responses?))?) +to +(?:the +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +(?:set +of +)?)?(?:interrogatories|requests? +for +(?:production|admissions?))\\b.*)$)(?:response|opposition)(?: +brief)?\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "general-motion-pages"
+      ]
+    },
+    "rule-12-or-56-reply": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?reply(?: +brief)? +(?:in +support +of|to) +(?:(?:the|its|his|her|their) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "rule-12-or-56-reply-pages"
+      ]
+    },
+    "reply": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?!(?:reply(?: +brief)? +(?:in +support +of|to) +(?:(?:the|its|his|her|their) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion +(?:for +(?:partial +)?summary judgment\\b(?! +(?:hearing|conference)\\b)|to +dismiss +(?:under|pursuant +to) +(?:rule|c\\.r\\.c\\.p\\.) +12\\(b\\)\\([12]\\)(?![\\w(])).*)$)reply(?: +brief)?\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "general-reply-pages"
+      ]
+    },
+    "brief": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:brief|memorandum) +in +support +of +(?:(?:a|the|its|his|her|their) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?motion\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "general-motion-pages"
+      ]
+    },
+    "new-case-complaint": {
+      "title_pattern": "(?:(?:pro se )?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:verified +)?(?:(?:initial|civil) +)*complaint\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": true,
+      "allow_blank_division": true,
+      "filing_packet": "new_case_complaint",
+      "length_presets": null
+    },
+    "amended-complaint": {
+      "title_pattern": "(?:(?:pro se )?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:verified +)?(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +)?amended +(?:and +(?:supplemental|restated) +)?complaint\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "answer": {
+      "title_pattern": "(?:(?:pro se )?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +)?(?:(?:amended|supplemental|verified) +)*answer\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "discovery-request": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:cross[- ])?(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +(?:set +of +)?)?(?:interrogatories|requests? +for +(?:production|admissions?))\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "discovery-disclosure": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|(?:thir|four|fif|six|seven|eigh|nine)teenth|(?:twentieth|thirtieth)|(?:twenty|thirty)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th)) +)?(?:(?:initial|supplemental) +)?(?:(?:rule|c\\.?r\\.?c\\.?p\\.?) +26(?:\\([a-z0-9]+\\))* +)?disclosures?\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "case-management-submission": {
+      "title_pattern": "(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:(?:pro se +)?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:(?:emergency|unopposed|opposed|joint|amended|supplemental|verified|renewed|stipulated|expedited) +)*(?:\\[proposed\\]|proposed) +case[- ]management +(?:order|plan)\\b.*",
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "proposed-order": {
+      "title_pattern": "(?:(?:\\[proposed\\]|proposed) +order\\b.*|order +(?:granting|denying|approving|resolving|setting|on|re|regarding)\\b.*)",
+      "filer_signature": false,
+      "certificate": false,
+      "judicial_closing": true,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": null
+    },
+    "supporting-declaration": {
+      "title_pattern": "(?:supporting +)?(?:declaration|affidavit) +of +.+ +in +support +of +(?:the +)?(?:(?:pro se )?(?:plaintiff|defendant|petitioner|respondent)(?:['’]s|s['’]) +)?(?:response|opposition)\\b.*",
+      "filer_signature": true,
+      "certificate": false,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": "motion_response_with_declaration",
+      "length_presets": null
+    },
+    "other-paper": {
+      "filer_signature": true,
+      "certificate": true,
+      "judicial_closing": false,
+      "blank_case_number": false,
+      "allow_blank_division": false,
+      "filing_packet": null,
+      "length_presets": [
+        "general-motion-pages"
+      ]
+    }
+  },
+  "fallback_document_type": "other-paper"
+}

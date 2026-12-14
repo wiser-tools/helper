@@ -1,0 +1,38 @@
+@prefix : <https://wisermethod.org/ontology/general#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Annotate only. The tool owns matching by name; unmatched nodes remain Candidate.
+# Vocabulary edits belong to a human. This skeleton holds classes, not the set's
+# confirmed individuals. Shapes: tools/knowledge-memory/references/schemas.md.
+
+<https://wisermethod.org/ontology/general> a owl:Ontology ;
+    rdfs:label "Wiser general knowledge ontology" ;
+    owl:versionInfo "0.1.0" .
+
+:Entity a owl:Class ; rdfs:label "Entity" .
+:Person a owl:Class ; rdfs:subClassOf :Entity ; rdfs:label "Person" .
+:Organization a owl:Class ; rdfs:subClassOf :Entity ; rdfs:label "Organization" .
+:Work a owl:Class ; rdfs:subClassOf :Entity ; rdfs:label "Work" ;
+    rdfs:comment "A book, article, post, page, recording, or other authored thing." .
+:Place a owl:Class ; rdfs:subClassOf :Entity ; rdfs:label "Place" .
+:Term a owl:Class ; rdfs:subClassOf :Entity ; rdfs:label "Term of art" .
+
+:Idea a owl:Class ; rdfs:label "Idea" ;
+    rdfs:comment "A reusable claim, method, principle, pattern, or decision theme." .
+:Fact a owl:Class ; rdfs:label "Fact" .
+:Decision a owl:Class ; rdfs:label "Decision" .
+:OpenQuestion a owl:Class ; rdfs:label "Open question" .
+
+:exemplifies a owl:ObjectProperty ; rdfs:label "EXEMPLIFIES" ; rdfs:domain :Idea .
+:dependsOn a owl:ObjectProperty ; rdfs:label "DEPENDS_ON" ; rdfs:domain :Idea ; rdfs:range :Idea .
+:contradicts a owl:ObjectProperty ; rdfs:label "CONTRADICTS" .
+:specializes a owl:ObjectProperty ; rdfs:label "SPECIALIZES" ; rdfs:domain :Idea ; rdfs:range :Idea .
+:decidedIn a owl:ObjectProperty ; rdfs:label "DECIDED_IN" ; rdfs:domain :Idea ; rdfs:range :Decision .
+:appliesTo a owl:ObjectProperty ; rdfs:label "APPLIES_TO" ; rdfs:domain :Idea .
+
+:status a owl:DatatypeProperty ; rdfs:label "status" ; rdfs:range xsd:string ;
+    rdfs:comment "Candidate | Canonical | Alias | Stale | Rejected" .
+:quote a owl:DatatypeProperty ; rdfs:label "quote" ; rdfs:range xsd:string ;
+    rdfs:comment "Verbatim, 40 words at most, from the source chunk." .
